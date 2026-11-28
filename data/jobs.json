@@ -5431,6 +5431,24 @@
       "tags": [],
       "requiredSkills": [],
       "allowedPassoutYears": []
+    },
+    {
+      "id": "job_7kqoiz",
+      "title": "Caregiver",
+      "company": "Sukino Continuum Care",
+      "type": "JOB",
+      "status": "PUBLISHED",
+      "locations": [
+        "Kochi",
+        "Kerala"
+      ],
+      "workMode": "ONSITE",
+      "applyLink": "https://in.indeed.com/cmp/Sukino-Healthcare-Solutions/jobs?jk=189cee924342390f",
+      "dateAdded": "2026-11-28",
+      "addedAt": "2026-11-28T14:56:11.651Z",
+      "tags": [],
+      "requiredSkills": [],
+      "allowedPassoutYears": []
     }
   ]
 }
