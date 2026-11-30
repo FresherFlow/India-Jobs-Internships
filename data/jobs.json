@@ -5449,6 +5449,24 @@
       "tags": [],
       "requiredSkills": [],
       "allowedPassoutYears": []
+    },
+    {
+      "id": "job_mzvje8",
+      "title": "Founder's Office Associate",
+      "company": "NAT HABIT",
+      "type": "JOB",
+      "status": "PUBLISHED",
+      "locations": [
+        "Gurugram",
+        "IN"
+      ],
+      "workMode": "ONSITE",
+      "applyLink": "https://in.linkedin.com/jobs/view/founder-s-office-associate-at-nat-habit-4496323219",
+      "dateAdded": "2026-11-30",
+      "addedAt": "2026-11-30T18:03:18.830Z",
+      "tags": [],
+      "requiredSkills": [],
+      "allowedPassoutYears": []
     }
   ]
 }
