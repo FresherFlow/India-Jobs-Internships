@@ -5467,6 +5467,25 @@
       "tags": [],
       "requiredSkills": [],
       "allowedPassoutYears": []
+    },
+    {
+      "id": "job_8z64rn",
+      "title": "SM - Enterprise Account Management",
+      "company": "Plum HQ",
+      "type": "JOB",
+      "status": "PUBLISHED",
+      "locations": [
+        "Bengaluru",
+        "Karnataka",
+        "India"
+      ],
+      "workMode": "ONSITE",
+      "applyLink": "https://careers.kula.ai/plumhq/69730",
+      "dateAdded": "2026-12-01",
+      "addedAt": "2026-12-01T13:40:36.547Z",
+      "tags": [],
+      "requiredSkills": [],
+      "allowedPassoutYears": []
     }
   ]
 }
