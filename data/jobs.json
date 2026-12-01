@@ -5486,6 +5486,23 @@
       "tags": [],
       "requiredSkills": [],
       "allowedPassoutYears": []
+    },
+    {
+      "id": "job_igizzf",
+      "title": "SSE React Native + iOS",
+      "company": "Oolka",
+      "type": "JOB",
+      "status": "PUBLISHED",
+      "locations": [
+        "Bangalore"
+      ],
+      "workMode": "ONSITE",
+      "applyLink": "https://www.instahyre.com/job-509347-sse-react-native-plus-ios-at-oolka-bangalore/",
+      "dateAdded": "2026-12-01",
+      "addedAt": "2026-12-01T13:41:14.636Z",
+      "tags": [],
+      "requiredSkills": [],
+      "allowedPassoutYears": []
     }
   ]
 }
