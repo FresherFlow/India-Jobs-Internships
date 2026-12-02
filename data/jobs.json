@@ -5503,6 +5503,23 @@
       "tags": [],
       "requiredSkills": [],
       "allowedPassoutYears": []
+    },
+    {
+      "id": "job_ykjghv",
+      "title": "Autostep (YC P26) Is Hiring – AI/Software Engineering Contractor",
+      "company": "Autostep",
+      "type": "JOB",
+      "status": "PUBLISHED",
+      "locations": [
+        "Remote"
+      ],
+      "workMode": "ONSITE",
+      "applyLink": "https://jobs.dover.com/autostep/6464a6d6-7483-4496-83c3-4e373e7b9244",
+      "dateAdded": "2026-12-02",
+      "addedAt": "2026-12-02T14:48:10.128Z",
+      "tags": [],
+      "requiredSkills": [],
+      "allowedPassoutYears": []
     }
   ]
 }
