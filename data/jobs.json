@@ -5539,6 +5539,23 @@
       "tags": [],
       "requiredSkills": [],
       "allowedPassoutYears": []
+    },
+    {
+      "id": "job_3ifo4t",
+      "title": "Operations & Quality Associate",
+      "company": "apna",
+      "type": "JOB",
+      "status": "PUBLISHED",
+      "locations": [
+        "India"
+      ],
+      "workMode": "ONSITE",
+      "applyLink": "https://apply.workable.com/j/EF5BCCAD48",
+      "dateAdded": "2026-12-03",
+      "addedAt": "2026-12-03T19:15:05.597Z",
+      "tags": [],
+      "requiredSkills": [],
+      "allowedPassoutYears": []
     }
   ]
 }
