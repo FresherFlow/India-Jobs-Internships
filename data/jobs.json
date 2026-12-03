@@ -5520,6 +5520,25 @@
       "tags": [],
       "requiredSkills": [],
       "allowedPassoutYears": []
+    },
+    {
+      "id": "job_xvq9e9",
+      "title": "Sales Operation",
+      "company": "Sigmoid",
+      "type": "JOB",
+      "status": "PUBLISHED",
+      "locations": [
+        "Bengaluru",
+        "Karnataka",
+        "India"
+      ],
+      "workMode": "ONSITE",
+      "applyLink": "https://job-boards.greenhouse.io/sigmoid/jobs/8949659002",
+      "dateAdded": "2026-12-03",
+      "addedAt": "2026-12-03T19:14:30.186Z",
+      "tags": [],
+      "requiredSkills": [],
+      "allowedPassoutYears": []
     }
   ]
 }
