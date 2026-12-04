@@ -5556,6 +5556,25 @@
       "tags": [],
       "requiredSkills": [],
       "allowedPassoutYears": []
+    },
+    {
+      "id": "job_ts638l",
+      "title": "Intern- Dispatch Officer",
+      "company": "Orange Health Labs",
+      "type": "INTERNSHIP",
+      "status": "PUBLISHED",
+      "locations": [
+        "Bengaluru",
+        "Karnataka",
+        "India"
+      ],
+      "workMode": "ONSITE",
+      "applyLink": "https://orangehealth.darwinbox.in/ms/candidatev2/main/careers/jobDetails/a6b1027d1eac43",
+      "dateAdded": "2026-12-04",
+      "addedAt": "2026-12-04T12:29:00.289Z",
+      "tags": [],
+      "requiredSkills": [],
+      "allowedPassoutYears": []
     }
   ]
 }
