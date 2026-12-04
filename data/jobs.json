@@ -5575,6 +5575,24 @@
       "tags": [],
       "requiredSkills": [],
       "allowedPassoutYears": []
+    },
+    {
+      "id": "job_19mt4c",
+      "title": "System Specialist - Trade Compliance",
+      "company": "NVIDIA",
+      "type": "JOB",
+      "status": "PUBLISHED",
+      "locations": [
+        "India",
+        "Pune"
+      ],
+      "workMode": "ONSITE",
+      "applyLink": "https://nvidia.eightfold.ai/careers/job/893399095350",
+      "dateAdded": "2026-12-04",
+      "addedAt": "2026-12-04T12:29:33.767Z",
+      "tags": [],
+      "requiredSkills": [],
+      "allowedPassoutYears": []
     }
   ]
 }
