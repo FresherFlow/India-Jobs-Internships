@@ -5593,6 +5593,25 @@
       "tags": [],
       "requiredSkills": [],
       "allowedPassoutYears": []
+    },
+    {
+      "id": "job_boglwk",
+      "title": "Guest Relation Executive",
+      "company": "Awfis",
+      "type": "JOB",
+      "status": "PUBLISHED",
+      "locations": [
+        "Delhi",
+        "DL",
+        "India"
+      ],
+      "workMode": "ONSITE",
+      "applyLink": "https://awfis.keka.com/careers/jobdetails/149238",
+      "dateAdded": "2026-12-05",
+      "addedAt": "2026-12-05T00:31:32.741Z",
+      "tags": [],
+      "requiredSkills": [],
+      "allowedPassoutYears": []
     }
   ]
 }
