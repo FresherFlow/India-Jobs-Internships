@@ -5612,6 +5612,23 @@
       "tags": [],
       "requiredSkills": [],
       "allowedPassoutYears": []
+    },
+    {
+      "id": "job_ick2wc",
+      "title": "Sales Employee",
+      "company": "BharatPe",
+      "type": "JOB",
+      "status": "PUBLISHED",
+      "locations": [
+        "Jhajjar"
+      ],
+      "workMode": "ONSITE",
+      "applyLink": "https://www.instahyre.com/job-530324-sales-employee-at-bharatpe-jhajjar/",
+      "dateAdded": "2026-12-05",
+      "addedAt": "2026-12-05T15:03:44.747Z",
+      "tags": [],
+      "requiredSkills": [],
+      "allowedPassoutYears": []
     }
   ]
 }
