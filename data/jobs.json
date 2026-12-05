@@ -5646,6 +5646,23 @@
       "tags": [],
       "requiredSkills": [],
       "allowedPassoutYears": []
+    },
+    {
+      "id": "job_q5ldqu",
+      "title": "Technical Executive",
+      "company": "India Shelter Finance",
+      "type": "JOB",
+      "status": "PUBLISHED",
+      "locations": [
+        "India>MAHARASHTRA>Buldhana>Buldhana"
+      ],
+      "workMode": "ONSITE",
+      "applyLink": "https://isfcareer.peoplestrong.com/job/detail/HIN_TE_1946376",
+      "dateAdded": "2026-12-05",
+      "addedAt": "2026-12-05T23:44:51.482Z",
+      "tags": [],
+      "requiredSkills": [],
+      "allowedPassoutYears": []
     }
   ]
 }
