@@ -5663,6 +5663,23 @@
       "tags": [],
       "requiredSkills": [],
       "allowedPassoutYears": []
+    },
+    {
+      "id": "job_ajec0v",
+      "title": "Customer Relationship Officer",
+      "company": "BlackBuck",
+      "type": "JOB",
+      "status": "PUBLISHED",
+      "locations": [
+        "Wardha"
+      ],
+      "workMode": "ONSITE",
+      "applyLink": "https://www.instahyre.com/job-548062-customer-relationship-officer-at-blackbuck-wardha/",
+      "dateAdded": "2026-12-06",
+      "addedAt": "2026-12-06T15:03:38.204Z",
+      "tags": [],
+      "requiredSkills": [],
+      "allowedPassoutYears": []
     }
   ]
 }
