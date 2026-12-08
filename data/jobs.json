@@ -5733,6 +5733,25 @@
       "tags": [],
       "requiredSkills": [],
       "allowedPassoutYears": []
+    },
+    {
+      "id": "job_k1kj9x",
+      "title": "Intern - Finance",
+      "company": "Purplle",
+      "type": "INTERNSHIP",
+      "status": "PUBLISHED",
+      "locations": [
+        "Mumbai",
+        "Maharashtra",
+        "India"
+      ],
+      "workMode": "ONSITE",
+      "applyLink": "https://purplle.turbohire.co/job/publicjobs/hwVjegLm4iGj7NbXiikwMlTiJ9lgeiOOJicyOP4zymUTnaTPZ8gmv0PeCbzepkDQ",
+      "dateAdded": "2026-12-08",
+      "addedAt": "2026-12-08T09:25:43.126Z",
+      "tags": [],
+      "requiredSkills": [],
+      "allowedPassoutYears": []
     }
   ]
 }
