@@ -5716,6 +5716,23 @@
       "tags": [],
       "requiredSkills": [],
       "allowedPassoutYears": []
+    },
+    {
+      "id": "job_cel4tc",
+      "title": "Zeit AI (YC S24) is hiring a product engineer (London)",
+      "company": "Zeit AI",
+      "type": "JOB",
+      "status": "PUBLISHED",
+      "locations": [
+        "Remote"
+      ],
+      "workMode": "ONSITE",
+      "applyLink": "https://jobs.ashbyhq.com/zeit-ai/92c655b7-3369-4a8d-8bff-07c53beda593",
+      "dateAdded": "2026-12-08",
+      "addedAt": "2026-12-08T09:25:12.902Z",
+      "tags": [],
+      "requiredSkills": [],
+      "allowedPassoutYears": []
     }
   ]
 }
