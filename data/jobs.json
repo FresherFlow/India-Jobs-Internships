@@ -5769,6 +5769,25 @@
       "tags": [],
       "requiredSkills": [],
       "allowedPassoutYears": []
+    },
+    {
+      "id": "job_ugtgzo",
+      "title": "AI Engineer ($200/hr)",
+      "company": "Ethos",
+      "type": "JOB",
+      "status": "PUBLISHED",
+      "locations": [
+        "Chennai",
+        "Tamil Nadu",
+        "India"
+      ],
+      "workMode": "ONSITE",
+      "applyLink": "https://in.linkedin.com/jobs/view/ai-engineer-%24200-hr-at-begun-4497711962",
+      "dateAdded": "2026-12-08",
+      "addedAt": "2026-12-08T22:58:46.110Z",
+      "tags": [],
+      "requiredSkills": [],
+      "allowedPassoutYears": []
     }
   ]
 }
