@@ -1,6 +1,6 @@
 # India Jobs and Internships
 
-![Jobs](https://img.shields.io/badge/Jobs-97-2E7D32) ![Internships](https://img.shields.io/badge/Internships-41-E86A1C) ![Updated](https://img.shields.io/badge/Updated-08_Dec_26-777777) [![Site](https://img.shields.io/badge/Site-live-2E7D32)](https://fresherflow.github.io/India-Jobs-Internships/) [![Data](https://img.shields.io/badge/Data-json-4A3BAA)](https://github.com/FresherFlow/India-Jobs-Internships/blob/main/data/jobs.json) [![Contribute](https://img.shields.io/badge/Contribute-add_a_role-E86A1C)](https://github.com/FresherFlow/India-Jobs-Internships/issues/new?template=new_role.yaml)
+![Jobs](https://img.shields.io/badge/Jobs-96-2E7D32) ![Internships](https://img.shields.io/badge/Internships-39-E86A1C) ![Updated](https://img.shields.io/badge/Updated-08_Dec_26-777777) [![Site](https://img.shields.io/badge/Site-live-2E7D32)](https://fresherflow.github.io/India-Jobs-Internships/) [![Data](https://img.shields.io/badge/Data-json-4A3BAA)](https://github.com/FresherFlow/India-Jobs-Internships/blob/main/data/jobs.json) [![Contribute](https://img.shields.io/badge/Contribute-add_a_role-E86A1C)](https://github.com/FresherFlow/India-Jobs-Internships/issues/new?template=new_role.yaml)
 
 **Live site: https://fresherflow.github.io/India-Jobs-Internships/**
 
@@ -182,13 +182,6 @@ See [CONTRIBUTING.md](./CONTRIBUTING.md) to add or edit roles.
 <td>Hazel (YC W24) Is Hiring a Product Designer</td>
 <td>Remote</td>
 <td align="center"><a href="https://www.ycombinator.com/companies/hazel-2/jobs/8EhsvYE-product-designer-contract"><img alt="Apply" src="https://img.shields.io/badge/Apply-0E7C7B?style=for-the-badge&logoColor=white"></a></td>
-<td>25 Nov 26</td>
-</tr>
-<tr>
-<td><strong>Vetic</strong></td>
-<td>Veterinarian</td>
-<td>Pune District<br>IN</td>
-<td align="center"><a href="https://in.linkedin.com/jobs/view/veterinarian-at-vetic-4494335620"><img alt="Apply" src="https://img.shields.io/badge/Apply-0E7C7B?style=for-the-badge&logoColor=white"></a></td>
 <td>25 Nov 26</td>
 </tr>
 <tr>
@@ -441,13 +434,6 @@ See [CONTRIBUTING.md](./CONTRIBUTING.md) to add or edit roles.
 <td>Executive – Supply Chain (Online distibution)</td>
 <td>Mumbai<br>Maharashtra<br>India</td>
 <td align="center"><a href="https://purplle.turbohire.co/job/publicjobs/VKW3HnbpGAmxsyBQE2oEL9J0_Iupbf%2FNfxD6XJUeQgtegDnnD4JTIjZGMJv1amek"><img alt="Apply" src="https://img.shields.io/badge/Apply-0E7C7B?style=for-the-badge&logoColor=white"></a></td>
-<td>27 Oct 26</td>
-</tr>
-<tr>
-<td><strong>FamPay</strong></td>
-<td>People Operations Intern</td>
-<td>Bengaluru</td>
-<td align="center"><a href="https://jobs.lever.co/fampay/213870db-ddfd-4519-9a57-54691d89cca5?lever-source%5B%5D=careers.peakxv.com"><img alt="Apply" src="https://img.shields.io/badge/Apply-0E7C7B?style=for-the-badge&logoColor=white"></a></td>
 <td>27 Oct 26</td>
 </tr>
 <tr>
@@ -795,13 +781,6 @@ See [CONTRIBUTING.md](./CONTRIBUTING.md) to add or edit roles.
 </tr>
 <tr>
 <td><strong>Amazon</strong></td>
-<td>Support Engineer Intern - 2027</td>
-<td>Hyderabad</td>
-<td align="center"><a href="https://www.amazon.jobs/en-gb/jobs/10498163/support-engineer-intern-2027"><img alt="Apply" src="https://img.shields.io/badge/Apply-0E7C7B?style=for-the-badge&logoColor=white"></a></td>
-<td>09 Sep 26</td>
-</tr>
-<tr>
-<td>↳</td>
 <td>Systems Development Engineer Intern - 2027</td>
 <td>Hyderabad</td>
 <td align="center"><a href="https://www.amazon.jobs/en-gb/jobs/10498161/systems-development-engineer-intern-2027"><img alt="Apply" src="https://img.shields.io/badge/Apply-0E7C7B?style=for-the-badge&logoColor=white"></a></td>
@@ -996,7 +975,7 @@ See [CONTRIBUTING.md](./CONTRIBUTING.md) to add or edit roles.
 ---
 
 <details>
-<summary><b>🔒 Closed roles (151)</b> <small>— click to expand</small></summary>
+<summary><b>🔒 Closed roles (154)</b> <small>— click to expand</small></summary>
 
 <small>These postings are no longer accepting applications but are kept for reference and possible re-openings.</small>
 
@@ -1011,6 +990,13 @@ See [CONTRIBUTING.md](./CONTRIBUTING.md) to add or edit roles.
 </tr>
 </thead>
 <tbody>
+<tr>
+<td><strong>Vetic</strong></td>
+<td>Veterinarian 🔒</td>
+<td>Pune District<br>IN</td>
+<td align="center"><a href="https://in.linkedin.com/jobs/view/veterinarian-at-vetic-4494335620"><img alt="Apply" src="https://img.shields.io/badge/Apply-0E7C7B?style=for-the-badge&logoColor=white"></a></td>
+<td>25 Nov 26</td>
+</tr>
 <tr>
 <td><strong>K12 Techno Services</strong></td>
 <td>Payroll Executive 🔒</td>
@@ -1087,6 +1073,13 @@ See [CONTRIBUTING.md](./CONTRIBUTING.md) to add or edit roles.
 <td>Bengaluru</td>
 <td align="center"><a href="https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4748409005"><img alt="Apply" src="https://img.shields.io/badge/Apply-0E7C7B?style=for-the-badge&logoColor=white"></a></td>
 <td>29 Oct 26</td>
+</tr>
+<tr>
+<td><strong>FamPay</strong></td>
+<td>People Operations Intern 🔒</td>
+<td>Bengaluru</td>
+<td align="center"><a href="https://jobs.lever.co/fampay/213870db-ddfd-4519-9a57-54691d89cca5?lever-source%5B%5D=careers.peakxv.com"><img alt="Apply" src="https://img.shields.io/badge/Apply-0E7C7B?style=for-the-badge&logoColor=white"></a></td>
+<td>27 Oct 26</td>
 </tr>
 <tr>
 <td><strong>Cuemath</strong></td>
@@ -1758,6 +1751,13 @@ See [CONTRIBUTING.md](./CONTRIBUTING.md) to add or edit roles.
 <td>Enterprise Talent (Apprentice) 🔒</td>
 <td>Mumbai</td>
 <td align="center"><a href="https://portal.careers.hsbc.com/careers/job/563774611993868"><img alt="Apply" src="https://img.shields.io/badge/Apply-0E7C7B?style=for-the-badge&logoColor=white"></a></td>
+<td>09 Sep 26</td>
+</tr>
+<tr>
+<td><strong>Amazon</strong></td>
+<td>Support Engineer Intern - 2027 🔒</td>
+<td>Hyderabad</td>
+<td align="center"><a href="https://www.amazon.jobs/en-gb/jobs/10498163/support-engineer-intern-2027"><img alt="Apply" src="https://img.shields.io/badge/Apply-0E7C7B?style=for-the-badge&logoColor=white"></a></td>
 <td>09 Sep 26</td>
 </tr>
 <tr>
