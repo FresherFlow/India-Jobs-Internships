@@ -1,6 +1,6 @@
 # India Jobs and Internships
 
-![Jobs](https://img.shields.io/badge/Jobs-98-2E7D32) ![Internships](https://img.shields.io/badge/Internships-39-E86A1C) ![Updated](https://img.shields.io/badge/Updated-08_Dec_26-777777) [![Site](https://img.shields.io/badge/Site-live-2E7D32)](https://fresherflow.github.io/India-Jobs-Internships/) [![Data](https://img.shields.io/badge/Data-json-4A3BAA)](https://github.com/FresherFlow/India-Jobs-Internships/blob/main/data/jobs.json) [![Contribute](https://img.shields.io/badge/Contribute-add_a_role-E86A1C)](https://github.com/FresherFlow/India-Jobs-Internships/issues/new?template=new_role.yaml)
+![Jobs](https://img.shields.io/badge/Jobs-96-2E7D32) ![Internships](https://img.shields.io/badge/Internships-39-E86A1C) ![Updated](https://img.shields.io/badge/Updated-09_Dec_26-777777) [![Site](https://img.shields.io/badge/Site-live-2E7D32)](https://fresherflow.github.io/India-Jobs-Internships/) [![Data](https://img.shields.io/badge/Data-json-4A3BAA)](https://github.com/FresherFlow/India-Jobs-Internships/blob/main/data/jobs.json) [![Contribute](https://img.shields.io/badge/Contribute-add_a_role-E86A1C)](https://github.com/FresherFlow/India-Jobs-Internships/issues/new?template=new_role.yaml)
 
 **Live site: https://fresherflow.github.io/India-Jobs-Internships/**
 
@@ -115,13 +115,6 @@ See [CONTRIBUTING.md](./CONTRIBUTING.md) to add or edit roles.
 <td>04 Dec 26</td>
 </tr>
 <tr>
-<td><strong>apna</strong></td>
-<td>Operations &amp; Quality Associate</td>
-<td>India</td>
-<td align="center"><a href="https://apply.workable.com/j/EF5BCCAD48"><img alt="Apply" src="https://img.shields.io/badge/Apply-0E7C7B?style=for-the-badge&logoColor=white"></a></td>
-<td>03 Dec 26</td>
-</tr>
-<tr>
 <td><strong>Sigmoid</strong></td>
 <td>Sales Operation</td>
 <td>Bengaluru<br>Karnataka<br>India</td>
@@ -224,13 +217,6 @@ See [CONTRIBUTING.md](./CONTRIBUTING.md) to add or edit roles.
 <td>CollectWise (YC F24) Is Hiring</td>
 <td>Remote</td>
 <td align="center"><a href="https://www.ycombinator.com/companies/collectwise/jobs/lgobCse-founding-customer-success-manager"><img alt="Apply" src="https://img.shields.io/badge/Apply-0E7C7B?style=for-the-badge&logoColor=white"></a></td>
-<td>23 Nov 26</td>
-</tr>
-<tr>
-<td><strong>BlackBuck</strong></td>
-<td>Telesales Executive</td>
-<td>Delhi</td>
-<td align="center"><a href="https://www.instahyre.com/job-491573-telesales-executive-at-blackbuck-delhi/"><img alt="Apply" src="https://img.shields.io/badge/Apply-0E7C7B?style=for-the-badge&logoColor=white"></a></td>
 <td>23 Nov 26</td>
 </tr>
 <tr>
@@ -989,7 +975,7 @@ See [CONTRIBUTING.md](./CONTRIBUTING.md) to add or edit roles.
 ---
 
 <details>
-<summary><b>🔒 Closed roles (154)</b> <small>— click to expand</small></summary>
+<summary><b>🔒 Closed roles (156)</b> <small>— click to expand</small></summary>
 
 <small>These postings are no longer accepting applications but are kept for reference and possible re-openings.</small>
 
@@ -1005,11 +991,25 @@ See [CONTRIBUTING.md](./CONTRIBUTING.md) to add or edit roles.
 </thead>
 <tbody>
 <tr>
+<td><strong>apna</strong></td>
+<td>Operations &amp; Quality Associate 🔒</td>
+<td>India</td>
+<td align="center"><a href="https://apply.workable.com/j/EF5BCCAD48"><img alt="Apply" src="https://img.shields.io/badge/Apply-0E7C7B?style=for-the-badge&logoColor=white"></a></td>
+<td>03 Dec 26</td>
+</tr>
+<tr>
 <td><strong>Vetic</strong></td>
 <td>Veterinarian 🔒</td>
 <td>Pune District<br>IN</td>
 <td align="center"><a href="https://in.linkedin.com/jobs/view/veterinarian-at-vetic-4494335620"><img alt="Apply" src="https://img.shields.io/badge/Apply-0E7C7B?style=for-the-badge&logoColor=white"></a></td>
 <td>25 Nov 26</td>
+</tr>
+<tr>
+<td><strong>BlackBuck</strong></td>
+<td>Telesales Executive 🔒</td>
+<td>Delhi</td>
+<td align="center"><a href="https://www.instahyre.com/job-491573-telesales-executive-at-blackbuck-delhi/"><img alt="Apply" src="https://img.shields.io/badge/Apply-0E7C7B?style=for-the-badge&logoColor=white"></a></td>
+<td>23 Nov 26</td>
 </tr>
 <tr>
 <td><strong>K12 Techno Services</strong></td>
