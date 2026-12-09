@@ -5788,6 +5788,24 @@
       "tags": [],
       "requiredSkills": [],
       "allowedPassoutYears": []
+    },
+    {
+      "id": "job_aoclax",
+      "title": "Pharmacist In Charge (Specialty) - Fort Worth, TX",
+      "company": "House Rx",
+      "type": "JOB",
+      "status": "PUBLISHED",
+      "locations": [
+        "Fort Worth",
+        "TX"
+      ],
+      "workMode": "ONSITE",
+      "applyLink": "https://www.houserx.com/careers?gh_jid=4761846005",
+      "dateAdded": "2026-12-09",
+      "addedAt": "2026-12-09T09:03:05.270Z",
+      "tags": [],
+      "requiredSkills": [],
+      "allowedPassoutYears": []
     }
   ]
 }
