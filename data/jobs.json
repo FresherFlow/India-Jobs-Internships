@@ -5840,6 +5840,23 @@
       "tags": [],
       "requiredSkills": [],
       "allowedPassoutYears": []
+    },
+    {
+      "id": "job_ao79xq",
+      "title": "Multifactor (YC F25) is hiring an agent infrastructure engineer in San Francisco",
+      "company": "Multifactor",
+      "type": "JOB",
+      "status": "PUBLISHED",
+      "locations": [
+        "Remote"
+      ],
+      "workMode": "ONSITE",
+      "applyLink": "https://www.ycombinator.com/companies/multifactor/jobs/JR7YPJD-senior-software-engineer-agent-infrastructure",
+      "dateAdded": "2026-12-10",
+      "addedAt": "2026-12-10T21:49:22.586Z",
+      "tags": [],
+      "requiredSkills": [],
+      "allowedPassoutYears": []
     }
   ]
 }
