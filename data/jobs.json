@@ -5806,6 +5806,23 @@
       "tags": [],
       "requiredSkills": [],
       "allowedPassoutYears": []
+    },
+    {
+      "id": "job_xropnf",
+      "title": "lending partnerships",
+      "company": "CRED",
+      "type": "JOB",
+      "status": "PUBLISHED",
+      "locations": [
+        "bengaluru"
+      ],
+      "workMode": "ONSITE",
+      "applyLink": "https://jobs.lever.co/cred/8a9aaa64-fddd-4369-80f5-44f9bfd463ed?lever-source%5B%5D=careers.peakxv.com",
+      "dateAdded": "2026-12-10",
+      "addedAt": "2026-12-10T02:09:19.840Z",
+      "tags": [],
+      "requiredSkills": [],
+      "allowedPassoutYears": []
     }
   ]
 }
