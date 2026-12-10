@@ -1,6 +1,6 @@
 # India Jobs and Internships
 
-![Jobs](https://img.shields.io/badge/Jobs-99-2E7D32) ![Internships](https://img.shields.io/badge/Internships-39-E86A1C) ![Updated](https://img.shields.io/badge/Updated-10_Dec_26-777777) [![Site](https://img.shields.io/badge/Site-live-2E7D32)](https://fresherflow.github.io/India-Jobs-Internships/) [![Data](https://img.shields.io/badge/Data-json-4A3BAA)](https://github.com/FresherFlow/India-Jobs-Internships/blob/main/data/jobs.json) [![Contribute](https://img.shields.io/badge/Contribute-add_a_role-E86A1C)](https://github.com/FresherFlow/India-Jobs-Internships/issues/new?template=new_role.yaml)
+![Jobs](https://img.shields.io/badge/Jobs-98-2E7D32) ![Internships](https://img.shields.io/badge/Internships-38-E86A1C) ![Updated](https://img.shields.io/badge/Updated-10_Dec_26-777777) [![Site](https://img.shields.io/badge/Site-live-2E7D32)](https://fresherflow.github.io/India-Jobs-Internships/) [![Data](https://img.shields.io/badge/Data-json-4A3BAA)](https://github.com/FresherFlow/India-Jobs-Internships/blob/main/data/jobs.json) [![Contribute](https://img.shields.io/badge/Contribute-add_a_role-E86A1C)](https://github.com/FresherFlow/India-Jobs-Internships/issues/new?template=new_role.yaml)
 
 **Live site: https://fresherflow.github.io/India-Jobs-Internships/**
 
@@ -85,13 +85,6 @@ See [CONTRIBUTING.md](./CONTRIBUTING.md) to add or edit roles.
 <td>Bengaluru<br>Karnataka<br>India</td>
 <td align="center"><a href="https://khatabook.turbohire.co/job/publicjobs/4RZgZF8Q44ymXFZXHyXMf1zIudwS6LN9_cj5SQ%2FTKg9syPW6C2TsjCS4lqWe%2F0QR"><img alt="Apply" src="https://img.shields.io/badge/Apply-0E7C7B?style=for-the-badge&logoColor=white"></a></td>
 <td>07 Dec 26</td>
-</tr>
-<tr>
-<td><strong>BlackBuck</strong></td>
-<td>Customer Relationship Officer</td>
-<td>Wardha</td>
-<td align="center"><a href="https://www.instahyre.com/job-548062-customer-relationship-officer-at-blackbuck-wardha/"><img alt="Apply" src="https://img.shields.io/badge/Apply-0E7C7B?style=for-the-badge&logoColor=white"></a></td>
-<td>06 Dec 26</td>
 </tr>
 <tr>
 <td><strong>India Shelter Finance</strong></td>
@@ -962,13 +955,6 @@ See [CONTRIBUTING.md](./CONTRIBUTING.md) to add or edit roles.
 <td>09 Sep 26</td>
 </tr>
 <tr>
-<td><strong>GE HealthCare</strong></td>
-<td>Research Intern - AI</td>
-<td>Bengaluru</td>
-<td align="center"><a href="https://careers.gehealthcare.com/global/en/job/R4043882/Research-Intern-AI"><img alt="Apply" src="https://img.shields.io/badge/Apply-0E7C7B?style=for-the-badge&logoColor=white"></a></td>
-<td>09 Sep 26</td>
-</tr>
-<tr>
 <td><strong>GlobalFoundries</strong></td>
 <td>Future Talent Pipeline</td>
 <td>Bengaluru</td>
@@ -996,7 +982,7 @@ See [CONTRIBUTING.md](./CONTRIBUTING.md) to add or edit roles.
 ---
 
 <details>
-<summary><b>🔒 Closed roles (156)</b> <small>— click to expand</small></summary>
+<summary><b>🔒 Closed roles (158)</b> <small>— click to expand</small></summary>
 
 <small>These postings are no longer accepting applications but are kept for reference and possible re-openings.</small>
 
@@ -1011,6 +997,13 @@ See [CONTRIBUTING.md](./CONTRIBUTING.md) to add or edit roles.
 </tr>
 </thead>
 <tbody>
+<tr>
+<td><strong>BlackBuck</strong></td>
+<td>Customer Relationship Officer 🔒</td>
+<td>Wardha</td>
+<td align="center"><a href="https://www.instahyre.com/job-548062-customer-relationship-officer-at-blackbuck-wardha/"><img alt="Apply" src="https://img.shields.io/badge/Apply-0E7C7B?style=for-the-badge&logoColor=white"></a></td>
+<td>06 Dec 26</td>
+</tr>
 <tr>
 <td><strong>apna</strong></td>
 <td>Operations &amp; Quality Associate 🔒</td>
@@ -1996,6 +1989,13 @@ See [CONTRIBUTING.md](./CONTRIBUTING.md) to add or edit roles.
 <td>Intern, Development 🔒</td>
 <td>Pune</td>
 <td align="center"><a href="https://iaaviz.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Jobs-at-Icertis/job/7561"><img alt="Apply" src="https://img.shields.io/badge/Apply-0E7C7B?style=for-the-badge&logoColor=white"></a></td>
+<td>09 Sep 26</td>
+</tr>
+<tr>
+<td><strong>GE HealthCare</strong></td>
+<td>Research Intern - AI 🔒</td>
+<td>Bengaluru</td>
+<td align="center"><a href="https://careers.gehealthcare.com/global/en/job/R4043882/Research-Intern-AI"><img alt="Apply" src="https://img.shields.io/badge/Apply-0E7C7B?style=for-the-badge&logoColor=white"></a></td>
 <td>09 Sep 26</td>
 </tr>
 <tr>
