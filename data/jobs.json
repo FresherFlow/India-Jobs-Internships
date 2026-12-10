@@ -5823,6 +5823,23 @@
       "tags": [],
       "requiredSkills": [],
       "allowedPassoutYears": []
+    },
+    {
+      "id": "job_hm6rpl",
+      "title": "Surveillance Associate",
+      "company": "Groww",
+      "type": "JOB",
+      "status": "PUBLISHED",
+      "locations": [
+        "Mumbai"
+      ],
+      "workMode": "ONSITE",
+      "applyLink": "https://www.instahyre.com/job-568385-surveillance-associate-at-groww-2-mumbai/",
+      "dateAdded": "2026-12-10",
+      "addedAt": "2026-12-10T02:09:53.072Z",
+      "tags": [],
+      "requiredSkills": [],
+      "allowedPassoutYears": []
     }
   ]
 }
