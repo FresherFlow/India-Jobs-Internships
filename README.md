@@ -1,6 +1,6 @@
 # India Jobs and Internships
 
-![Jobs](https://img.shields.io/badge/Jobs-100-2E7D32) ![Internships](https://img.shields.io/badge/Internships-38-E86A1C) ![Updated](https://img.shields.io/badge/Updated-12_Dec_26-777777) [![Site](https://img.shields.io/badge/Site-live-2E7D32)](https://fresherflow.github.io/India-Jobs-Internships/) [![Data](https://img.shields.io/badge/Data-json-4A3BAA)](https://github.com/FresherFlow/India-Jobs-Internships/blob/main/data/jobs.json) [![Contribute](https://img.shields.io/badge/Contribute-add_a_role-E86A1C)](https://github.com/FresherFlow/India-Jobs-Internships/issues/new?template=new_role.yaml)
+![Jobs](https://img.shields.io/badge/Jobs-98-2E7D32) ![Internships](https://img.shields.io/badge/Internships-38-E86A1C) ![Updated](https://img.shields.io/badge/Updated-12_Dec_26-777777) [![Site](https://img.shields.io/badge/Site-live-2E7D32)](https://fresherflow.github.io/India-Jobs-Internships/) [![Data](https://img.shields.io/badge/Data-json-4A3BAA)](https://github.com/FresherFlow/India-Jobs-Internships/blob/main/data/jobs.json) [![Contribute](https://img.shields.io/badge/Contribute-add_a_role-E86A1C)](https://github.com/FresherFlow/India-Jobs-Internships/issues/new?template=new_role.yaml)
 
 **Live site: https://fresherflow.github.io/India-Jobs-Internships/**
 
@@ -115,13 +115,6 @@ See [CONTRIBUTING.md](./CONTRIBUTING.md) to add or edit roles.
 <td>05 Dec 26</td>
 </tr>
 <tr>
-<td><strong>BharatPe</strong></td>
-<td>Sales Employee</td>
-<td>Jhajjar</td>
-<td align="center"><a href="https://www.instahyre.com/job-530324-sales-employee-at-bharatpe-jhajjar/"><img alt="Apply" src="https://img.shields.io/badge/Apply-0E7C7B?style=for-the-badge&logoColor=white"></a></td>
-<td>05 Dec 26</td>
-</tr>
-<tr>
 <td><strong>Awfis</strong></td>
 <td>Guest Relation Executive</td>
 <td>Delhi<br>DL<br>India</td>
@@ -211,13 +204,6 @@ See [CONTRIBUTING.md](./CONTRIBUTING.md) to add or edit roles.
 <td>Bengaluru<br>Karnataka<br>India</td>
 <td align="center"><a href="https://careers.kula.ai/plumhq/69557"><img alt="Apply" src="https://img.shields.io/badge/Apply-0E7C7B?style=for-the-badge&logoColor=white"></a></td>
 <td>26 Nov 26</td>
-</tr>
-<tr>
-<td><strong>Hazel</strong></td>
-<td>Hazel (YC W24) Is Hiring a Product Designer</td>
-<td>Remote</td>
-<td align="center"><a href="https://www.ycombinator.com/companies/hazel-2/jobs/8EhsvYE-product-designer-contract"><img alt="Apply" src="https://img.shields.io/badge/Apply-0E7C7B?style=for-the-badge&logoColor=white"></a></td>
-<td>25 Nov 26</td>
 </tr>
 <tr>
 <td><strong>Ritual</strong></td>
@@ -996,7 +982,7 @@ See [CONTRIBUTING.md](./CONTRIBUTING.md) to add or edit roles.
 ---
 
 <details>
-<summary><b>🔒 Closed roles (158)</b> <small>— click to expand</small></summary>
+<summary><b>🔒 Closed roles (160)</b> <small>— click to expand</small></summary>
 
 <small>These postings are no longer accepting applications but are kept for reference and possible re-openings.</small>
 
@@ -1019,11 +1005,25 @@ See [CONTRIBUTING.md](./CONTRIBUTING.md) to add or edit roles.
 <td>06 Dec 26</td>
 </tr>
 <tr>
+<td><strong>BharatPe</strong></td>
+<td>Sales Employee 🔒</td>
+<td>Jhajjar</td>
+<td align="center"><a href="https://www.instahyre.com/job-530324-sales-employee-at-bharatpe-jhajjar/"><img alt="Apply" src="https://img.shields.io/badge/Apply-0E7C7B?style=for-the-badge&logoColor=white"></a></td>
+<td>05 Dec 26</td>
+</tr>
+<tr>
 <td><strong>apna</strong></td>
 <td>Operations &amp; Quality Associate 🔒</td>
 <td>India</td>
 <td align="center"><a href="https://apply.workable.com/j/EF5BCCAD48"><img alt="Apply" src="https://img.shields.io/badge/Apply-0E7C7B?style=for-the-badge&logoColor=white"></a></td>
 <td>03 Dec 26</td>
+</tr>
+<tr>
+<td><strong>Hazel</strong></td>
+<td>Hazel (YC W24) Is Hiring a Product Designer 🔒</td>
+<td>Remote</td>
+<td align="center"><a href="https://www.ycombinator.com/companies/hazel-2/jobs/8EhsvYE-product-designer-contract"><img alt="Apply" src="https://img.shields.io/badge/Apply-0E7C7B?style=for-the-badge&logoColor=white"></a></td>
+<td>25 Nov 26</td>
 </tr>
 <tr>
 <td><strong>Vetic</strong></td>
