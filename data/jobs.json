@@ -5857,6 +5857,23 @@
       "tags": [],
       "requiredSkills": [],
       "allowedPassoutYears": []
+    },
+    {
+      "id": "job_o7ohqr",
+      "title": "Somethings Mentor (Alaska)",
+      "company": "Somethings",
+      "type": "JOB",
+      "status": "PUBLISHED",
+      "locations": [
+        "Remote"
+      ],
+      "workMode": "ONSITE",
+      "applyLink": "https://jobs.ashbyhq.com/somethings/37bf4c58-3460-4858-a4e0-3d4fd31f0b8c",
+      "dateAdded": "2026-12-12",
+      "addedAt": "2026-12-12T09:04:38.627Z",
+      "tags": [],
+      "requiredSkills": [],
+      "allowedPassoutYears": []
     }
   ]
 }
