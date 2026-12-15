@@ -5891,6 +5891,25 @@
       "tags": [],
       "requiredSkills": [],
       "allowedPassoutYears": []
+    },
+    {
+      "id": "job_eknsr5",
+      "title": "Business Development Associate ( Personal Insurance, Remote)",
+      "company": "Plum HQ",
+      "type": "JOB",
+      "status": "PUBLISHED",
+      "locations": [
+        "Bengaluru",
+        "Karnataka",
+        "India"
+      ],
+      "workMode": "ONSITE",
+      "applyLink": "https://careers.kula.ai/plumhq/70770",
+      "dateAdded": "2026-12-15",
+      "addedAt": "2026-12-15T09:31:17.701Z",
+      "tags": [],
+      "requiredSkills": [],
+      "allowedPassoutYears": []
     }
   ]
 }
