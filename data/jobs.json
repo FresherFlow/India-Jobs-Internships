@@ -5910,6 +5910,23 @@
       "tags": [],
       "requiredSkills": [],
       "allowedPassoutYears": []
+    },
+    {
+      "id": "job_r3rmzr",
+      "title": "Collection Officer",
+      "company": "India Shelter Finance",
+      "type": "JOB",
+      "status": "PUBLISHED",
+      "locations": [
+        "India>MADHYA PRADESH>Indore 1>Indore 1"
+      ],
+      "workMode": "ONSITE",
+      "applyLink": "https://isfcareer.peoplestrong.com/job/detail/HIN_CO_1956806",
+      "dateAdded": "2026-12-15",
+      "addedAt": "2026-12-15T09:31:44.261Z",
+      "tags": [],
+      "requiredSkills": [],
+      "allowedPassoutYears": []
     }
   ]
 }
