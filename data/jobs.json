@@ -5999,6 +5999,25 @@
       "tags": [],
       "requiredSkills": [],
       "allowedPassoutYears": []
+    },
+    {
+      "id": "job_yebuh3",
+      "title": "PhD Counsellor",
+      "company": "Leap Finance",
+      "type": "JOB",
+      "status": "PUBLISHED",
+      "locations": [
+        "Bengaluru",
+        "Karnataka",
+        "India"
+      ],
+      "workMode": "ONSITE",
+      "applyLink": "https://app.turbohire.co/job/publicjobs/2BfaSjYKAjV9%2FZ5wgiOz0B8r562uShbl1bfQnf9ol%2FbOuZsh_kqRwrybjW75rPUR",
+      "dateAdded": "2026-12-17",
+      "addedAt": "2026-12-17T12:16:43.272Z",
+      "tags": [],
+      "requiredSkills": [],
+      "allowedPassoutYears": []
     }
   ]
 }
