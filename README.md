@@ -1,6 +1,6 @@
 # India Jobs and Internships
 
-![Jobs](https://img.shields.io/badge/Jobs-102-2E7D32) ![Internships](https://img.shields.io/badge/Internships-38-E86A1C) ![Updated](https://img.shields.io/badge/Updated-16_Dec_26-777777) [![Site](https://img.shields.io/badge/Site-live-2E7D32)](https://fresherflow.github.io/India-Jobs-Internships/) [![Data](https://img.shields.io/badge/Data-json-4A3BAA)](https://github.com/FresherFlow/India-Jobs-Internships/blob/main/data/jobs.json) [![Contribute](https://img.shields.io/badge/Contribute-add_a_role-E86A1C)](https://github.com/FresherFlow/India-Jobs-Internships/issues/new?template=new_role.yaml)
+![Jobs](https://img.shields.io/badge/Jobs-101-2E7D32) ![Internships](https://img.shields.io/badge/Internships-38-E86A1C) ![Updated](https://img.shields.io/badge/Updated-17_Dec_26-777777) [![Site](https://img.shields.io/badge/Site-live-2E7D32)](https://fresherflow.github.io/India-Jobs-Internships/) [![Data](https://img.shields.io/badge/Data-json-4A3BAA)](https://github.com/FresherFlow/India-Jobs-Internships/blob/main/data/jobs.json) [![Contribute](https://img.shields.io/badge/Contribute-add_a_role-E86A1C)](https://github.com/FresherFlow/India-Jobs-Internships/issues/new?template=new_role.yaml)
 
 **Live site: https://fresherflow.github.io/India-Jobs-Internships/**
 
@@ -365,13 +365,6 @@ See [CONTRIBUTING.md](./CONTRIBUTING.md) to add or edit roles.
 <td>Delhi<br>India</td>
 <td align="center"><a href="https://jobs.ashbyhq.com/bolna/13723577-e495-4ba5-b604-356d9465ff03"><img alt="Apply" src="https://img.shields.io/badge/Apply-0E7C7B?style=for-the-badge&logoColor=white"></a></td>
 <td>11 Nov 26</td>
-</tr>
-<tr>
-<td><strong>GLG</strong></td>
-<td>Associate, Compliance (Resolutions)</td>
-<td>Gurugram</td>
-<td align="center"><a href="https://glginsights.com/careers/jobs/7731508003?gh_jid=7731508003"><img alt="Apply" src="https://img.shields.io/badge/Apply-0E7C7B?style=for-the-badge&logoColor=white"></a></td>
-<td>10 Nov 26</td>
 </tr>
 <tr>
 <td><strong>Khatabook</strong></td>
@@ -1010,7 +1003,7 @@ See [CONTRIBUTING.md](./CONTRIBUTING.md) to add or edit roles.
 ---
 
 <details>
-<summary><b>🔒 Closed roles (163)</b> <small>— click to expand</small></summary>
+<summary><b>🔒 Closed roles (164)</b> <small>— click to expand</small></summary>
 
 <small>These postings are no longer accepting applications but are kept for reference and possible re-openings.</small>
 
@@ -1121,6 +1114,13 @@ See [CONTRIBUTING.md](./CONTRIBUTING.md) to add or edit roles.
 <td>DE Intern + SDE Trainee - Off Campus Hiring 2026 🔒</td>
 <td>Bengaluru</td>
 <td align="center"><a href="https://job-boards.greenhouse.io/sigmoid/jobs/8927991002"><img alt="Apply" src="https://img.shields.io/badge/Apply-0E7C7B?style=for-the-badge&logoColor=white"></a></td>
+<td>10 Nov 26</td>
+</tr>
+<tr>
+<td><strong>GLG</strong></td>
+<td>Associate, Compliance (Resolutions) 🔒</td>
+<td>Gurugram</td>
+<td align="center"><a href="https://glginsights.com/careers/jobs/7731508003?gh_jid=7731508003"><img alt="Apply" src="https://img.shields.io/badge/Apply-0E7C7B?style=for-the-badge&logoColor=white"></a></td>
 <td>10 Nov 26</td>
 </tr>
 <tr>
