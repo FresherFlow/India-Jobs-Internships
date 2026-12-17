@@ -6018,6 +6018,23 @@
       "tags": [],
       "requiredSkills": [],
       "allowedPassoutYears": []
+    },
+    {
+      "id": "job_vxz5gp",
+      "title": "Sprites (YC W22) is hiring an AI harness engineer in San Francisco",
+      "company": "Sprites",
+      "type": "JOB",
+      "status": "PUBLISHED",
+      "locations": [
+        "Remote"
+      ],
+      "workMode": "ONSITE",
+      "applyLink": "https://www.workatastartup.com/jobs/131519",
+      "dateAdded": "2026-12-17",
+      "addedAt": "2026-12-17T21:44:56.564Z",
+      "tags": [],
+      "requiredSkills": [],
+      "allowedPassoutYears": []
     }
   ]
 }
