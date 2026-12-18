@@ -6069,6 +6069,23 @@
       "tags": [],
       "requiredSkills": [],
       "allowedPassoutYears": []
+    },
+    {
+      "id": "job_h0o1h4",
+      "title": "Recovery Officer",
+      "company": "India Shelter Finance",
+      "type": "JOB",
+      "status": "PUBLISHED",
+      "locations": [
+        "India>MADHYA PRADESH>Jabalpur>Jabalpur"
+      ],
+      "workMode": "ONSITE",
+      "applyLink": "https://isfcareer.peoplestrong.com/job/detail/HIN_RO_1956795",
+      "dateAdded": "2026-12-18",
+      "addedAt": "2026-12-18T21:32:11.643Z",
+      "tags": [],
+      "requiredSkills": [],
+      "allowedPassoutYears": []
     }
   ]
 }
