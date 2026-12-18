@@ -1,6 +1,6 @@
 # India Jobs and Internships
 
-![Jobs](https://img.shields.io/badge/Jobs-103-2E7D32) ![Internships](https://img.shields.io/badge/Internships-38-E86A1C) ![Updated](https://img.shields.io/badge/Updated-17_Dec_26-777777) [![Site](https://img.shields.io/badge/Site-live-2E7D32)](https://fresherflow.github.io/India-Jobs-Internships/) [![Data](https://img.shields.io/badge/Data-json-4A3BAA)](https://github.com/FresherFlow/India-Jobs-Internships/blob/main/data/jobs.json) [![Contribute](https://img.shields.io/badge/Contribute-add_a_role-E86A1C)](https://github.com/FresherFlow/India-Jobs-Internships/issues/new?template=new_role.yaml)
+![Jobs](https://img.shields.io/badge/Jobs-103-2E7D32) ![Internships](https://img.shields.io/badge/Internships-37-E86A1C) ![Updated](https://img.shields.io/badge/Updated-18_Dec_26-777777) [![Site](https://img.shields.io/badge/Site-live-2E7D32)](https://fresherflow.github.io/India-Jobs-Internships/) [![Data](https://img.shields.io/badge/Data-json-4A3BAA)](https://github.com/FresherFlow/India-Jobs-Internships/blob/main/data/jobs.json) [![Contribute](https://img.shields.io/badge/Contribute-add_a_role-E86A1C)](https://github.com/FresherFlow/India-Jobs-Internships/issues/new?template=new_role.yaml)
 
 **Live site: https://fresherflow.github.io/India-Jobs-Internships/**
 
@@ -360,14 +360,7 @@ See [CONTRIBUTING.md](./CONTRIBUTING.md) to add or edit roles.
 <td>12 Nov 26</td>
 </tr>
 <tr>
-<td><strong>Zopper</strong></td>
-<td>Service Operations (Customer Support) Internship in Delhi, Greater Noida, Gautam Buddha Nagar, Noida, Central, Noida</td>
-<td>Delhi<br>IN</td>
-<td align="center"><a href="https://in.linkedin.com/jobs/view/service-operations-customer-support-internship-in-delhi-greater-noida-gautam-buddha-nagar-noida-central-noida-at-zopper-4487863303"><img alt="Apply" src="https://img.shields.io/badge/Apply-0E7C7B?style=for-the-badge&logoColor=white"></a></td>
-<td>12 Nov 26</td>
-</tr>
-<tr>
-<td><strong>TestMu</strong></td>
+<td>↳</td>
 <td>SDET-I</td>
 <td>Noida<br>UP<br>India</td>
 <td align="center"><a href="https://lambdatest.keka.com/careers/jobdetails/145411"><img alt="Apply" src="https://img.shields.io/badge/Apply-0E7C7B?style=for-the-badge&logoColor=white"></a></td>
@@ -1017,7 +1010,7 @@ See [CONTRIBUTING.md](./CONTRIBUTING.md) to add or edit roles.
 ---
 
 <details>
-<summary><b>🔒 Closed roles (164)</b> <small>— click to expand</small></summary>
+<summary><b>🔒 Closed roles (165)</b> <small>— click to expand</small></summary>
 
 <small>These postings are no longer accepting applications but are kept for reference and possible re-openings.</small>
 
@@ -1115,6 +1108,13 @@ See [CONTRIBUTING.md](./CONTRIBUTING.md) to add or edit roles.
 <td>Bengaluru<br>IN</td>
 <td align="center"><a href="https://in.linkedin.com/jobs/view/client-partnership-associate-at-orbitshift-ai-4489574557"><img alt="Apply" src="https://img.shields.io/badge/Apply-0E7C7B?style=for-the-badge&logoColor=white"></a></td>
 <td>14 Nov 26</td>
+</tr>
+<tr>
+<td><strong>Zopper</strong></td>
+<td>Service Operations (Customer Support) Internship in Delhi, Greater Noida, Gautam Buddha Nagar, Noida, Central, Noida 🔒</td>
+<td>Delhi<br>IN</td>
+<td align="center"><a href="https://in.linkedin.com/jobs/view/service-operations-customer-support-internship-in-delhi-greater-noida-gautam-buddha-nagar-noida-central-noida-at-zopper-4487863303"><img alt="Apply" src="https://img.shields.io/badge/Apply-0E7C7B?style=for-the-badge&logoColor=white"></a></td>
+<td>12 Nov 26</td>
 </tr>
 <tr>
 <td><strong>K12 Techno Services</strong></td>
