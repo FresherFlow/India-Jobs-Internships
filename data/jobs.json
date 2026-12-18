@@ -6052,6 +6052,23 @@
       "tags": [],
       "requiredSkills": [],
       "allowedPassoutYears": []
+    },
+    {
+      "id": "job_6sq0yv",
+      "title": "Glasskube (YC S24) Is Hiring a Founding GTM in Chicago",
+      "company": "Glasskube",
+      "type": "JOB",
+      "status": "PUBLISHED",
+      "locations": [
+        "Remote"
+      ],
+      "workMode": "ONSITE",
+      "applyLink": "https://www.ycombinator.com/companies/glasskube/jobs/RUjNOvW-founding-gtm",
+      "dateAdded": "2026-12-18",
+      "addedAt": "2026-12-18T17:17:37.749Z",
+      "tags": [],
+      "requiredSkills": [],
+      "allowedPassoutYears": []
     }
   ]
 }
