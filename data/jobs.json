@@ -6035,6 +6035,23 @@
       "tags": [],
       "requiredSkills": [],
       "allowedPassoutYears": []
+    },
+    {
+      "id": "job_jixf8h",
+      "title": "influencer marketing",
+      "company": "CRED",
+      "type": "JOB",
+      "status": "PUBLISHED",
+      "locations": [
+        "bengaluru"
+      ],
+      "workMode": "ONSITE",
+      "applyLink": "https://jobs.lever.co/cred/7fb37860-3138-4ea7-9a16-06ab8aabd498?lever-source%5B%5D=careers.peakxv.com",
+      "dateAdded": "2026-12-18",
+      "addedAt": "2026-12-18T11:54:47.752Z",
+      "tags": [],
+      "requiredSkills": [],
+      "allowedPassoutYears": []
     }
   ]
 }
