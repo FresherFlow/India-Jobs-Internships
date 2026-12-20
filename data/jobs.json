@@ -6105,6 +6105,25 @@
       "tags": [],
       "requiredSkills": [],
       "allowedPassoutYears": []
+    },
+    {
+      "id": "job_8ucuw5",
+      "title": "AI Engineer ($200/hr)",
+      "company": "Ethos",
+      "type": "JOB",
+      "status": "PUBLISHED",
+      "locations": [
+        "Noida",
+        "Uttar Pradesh",
+        "India"
+      ],
+      "workMode": "ONSITE",
+      "applyLink": "https://in.linkedin.com/jobs/view/ai-engineer-%24200-hr-at-begun-4497717750",
+      "dateAdded": "2026-12-20",
+      "addedAt": "2026-12-20T21:01:51.917Z",
+      "tags": [],
+      "requiredSkills": [],
+      "allowedPassoutYears": []
     }
   ]
 }
