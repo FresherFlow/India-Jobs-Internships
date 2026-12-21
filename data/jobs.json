@@ -6124,6 +6124,25 @@
       "tags": [],
       "requiredSkills": [],
       "allowedPassoutYears": []
+    },
+    {
+      "id": "job_eyy3id",
+      "title": "Business Program Management Apprentice",
+      "company": "Microsoft",
+      "type": "JOB",
+      "status": "PUBLISHED",
+      "locations": [
+        "India",
+        "Haryana",
+        "Gurgaon"
+      ],
+      "workMode": "ONSITE",
+      "applyLink": "https://apply.careers.microsoft.com/careers/job/1970393557139128",
+      "dateAdded": "2026-12-21",
+      "addedAt": "2026-12-21T14:01:11.070Z",
+      "tags": [],
+      "requiredSkills": [],
+      "allowedPassoutYears": []
     }
   ]
 }
