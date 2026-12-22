@@ -6202,6 +6202,24 @@
       "tags": [],
       "requiredSkills": [],
       "allowedPassoutYears": []
+    },
+    {
+      "id": "job_64jhbo",
+      "title": "Information Technology Help Desk Coordinator",
+      "company": "MedGenome",
+      "type": "JOB",
+      "status": "PUBLISHED",
+      "locations": [
+        "Bengaluru",
+        "IN"
+      ],
+      "workMode": "ONSITE",
+      "applyLink": "https://in.linkedin.com/jobs/view/information-technology-help-desk-coordinator-at-medgenome-4504445657",
+      "dateAdded": "2026-12-22",
+      "addedAt": "2026-12-22T22:43:14.465Z",
+      "tags": [],
+      "requiredSkills": [],
+      "allowedPassoutYears": []
     }
   ]
 }
