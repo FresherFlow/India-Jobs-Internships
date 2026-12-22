@@ -6185,6 +6185,23 @@
       "tags": [],
       "requiredSkills": [],
       "allowedPassoutYears": []
+    },
+    {
+      "id": "job_o4ru5",
+      "title": "Co Op Intern",
+      "company": "Haier",
+      "type": "INTERNSHIP",
+      "status": "PUBLISHED",
+      "locations": [
+        "IND Bangalore KA"
+      ],
+      "workMode": "ONSITE",
+      "applyLink": "https://haier.wd3.myworkdayjobs.com/GE_Appliances/job/IND-Bangalore-KA/Co-op-Intern_REQ-26671?source=LinkedIn",
+      "dateAdded": "2026-12-22",
+      "addedAt": "2026-12-22T13:22:07.177Z",
+      "tags": [],
+      "requiredSkills": [],
+      "allowedPassoutYears": []
     }
   ]
 }
