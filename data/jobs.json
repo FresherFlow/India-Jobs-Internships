@@ -6143,6 +6143,27 @@
       "tags": [],
       "requiredSkills": [],
       "allowedPassoutYears": []
+    },
+    {
+      "id": "job_bn0t3k",
+      "title": "General Ledger Accountant (Contract - 1 Year)",
+      "company": "Eightfold.ai",
+      "type": "JOB",
+      "status": "PUBLISHED",
+      "locations": [
+        "Noida",
+        "UP",
+        "IN",
+        "IN; Bengaluru",
+        "KA"
+      ],
+      "workMode": "ONSITE",
+      "applyLink": "https://app.eightfold.ai/careers/job/68765748388",
+      "dateAdded": "2026-12-22",
+      "addedAt": "2026-12-22T00:00:03.927Z",
+      "tags": [],
+      "requiredSkills": [],
+      "allowedPassoutYears": []
     }
   ]
 }
