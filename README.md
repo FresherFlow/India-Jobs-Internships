@@ -1,6 +1,6 @@
 # India Jobs and Internships
 
-![Jobs](https://img.shields.io/badge/Jobs-110-2E7D32) ![Internships](https://img.shields.io/badge/Internships-37-E86A1C) ![Updated](https://img.shields.io/badge/Updated-22_Dec_26-777777) [![Site](https://img.shields.io/badge/Site-live-2E7D32)](https://fresherflow.github.io/India-Jobs-Internships/) [![Data](https://img.shields.io/badge/Data-json-4A3BAA)](https://github.com/FresherFlow/India-Jobs-Internships/blob/main/data/jobs.json) [![Contribute](https://img.shields.io/badge/Contribute-add_a_role-E86A1C)](https://github.com/FresherFlow/India-Jobs-Internships/issues/new?template=new_role.yaml)
+![Jobs](https://img.shields.io/badge/Jobs-104-2E7D32) ![Internships](https://img.shields.io/badge/Internships-37-E86A1C) ![Updated](https://img.shields.io/badge/Updated-22_Dec_26-777777) [![Site](https://img.shields.io/badge/Site-live-2E7D32)](https://fresherflow.github.io/India-Jobs-Internships/) [![Data](https://img.shields.io/badge/Data-json-4A3BAA)](https://github.com/FresherFlow/India-Jobs-Internships/blob/main/data/jobs.json) [![Contribute](https://img.shields.io/badge/Contribute-add_a_role-E86A1C)](https://github.com/FresherFlow/India-Jobs-Internships/issues/new?template=new_role.yaml)
 
 **Live site: https://fresherflow.github.io/India-Jobs-Internships/**
 
@@ -122,13 +122,6 @@ See [CONTRIBUTING.md](./CONTRIBUTING.md) to add or edit roles.
 <td>15 Dec 26</td>
 </tr>
 <tr>
-<td><strong>Plum HQ</strong></td>
-<td>Business Development Associate ( Personal Insurance, Remote)</td>
-<td>Bengaluru<br>Karnataka<br>India</td>
-<td align="center"><a href="https://careers.kula.ai/plumhq/70770"><img alt="Apply" src="https://img.shields.io/badge/Apply-0E7C7B?style=for-the-badge&logoColor=white"></a></td>
-<td>15 Dec 26</td>
-</tr>
-<tr>
 <td><strong>Somethings</strong></td>
 <td>Somethings Mentor (General)</td>
 <td>Remote</td>
@@ -147,13 +140,6 @@ See [CONTRIBUTING.md](./CONTRIBUTING.md) to add or edit roles.
 <td>Multifactor (YC F25) is hiring an agent infrastructure engineer in San Francisco</td>
 <td>Remote</td>
 <td align="center"><a href="https://www.ycombinator.com/companies/multifactor/jobs/JR7YPJD-senior-software-engineer-agent-infrastructure"><img alt="Apply" src="https://img.shields.io/badge/Apply-0E7C7B?style=for-the-badge&logoColor=white"></a></td>
-<td>10 Dec 26</td>
-</tr>
-<tr>
-<td><strong>Groww</strong></td>
-<td>Surveillance Associate</td>
-<td>Mumbai</td>
-<td align="center"><a href="https://www.instahyre.com/job-568385-surveillance-associate-at-groww-2-mumbai/"><img alt="Apply" src="https://img.shields.io/badge/Apply-0E7C7B?style=for-the-badge&logoColor=white"></a></td>
 <td>10 Dec 26</td>
 </tr>
 <tr>
@@ -350,13 +336,6 @@ See [CONTRIBUTING.md](./CONTRIBUTING.md) to add or edit roles.
 <td>Digital Solution Area Specialists - Copilot</td>
 <td>India<br>Karnataka<br>Bangalore</td>
 <td align="center"><a href="https://apply.careers.microsoft.com/careers/job/1970393557073138"><img alt="Apply" src="https://img.shields.io/badge/Apply-0E7C7B?style=for-the-badge&logoColor=white"></a></td>
-<td>20 Nov 26</td>
-</tr>
-<tr>
-<td><strong>Orange Health Labs</strong></td>
-<td>Sales Operations Associate</td>
-<td>Bengaluru<br>Karnataka<br>India; Karnataka<br>India</td>
-<td align="center"><a href="https://orangehealth.darwinbox.in/ms/candidatev2/main/careers/jobDetails/a6afefeae8e5fd"><img alt="Apply" src="https://img.shields.io/badge/Apply-0E7C7B?style=for-the-badge&logoColor=white"></a></td>
 <td>20 Nov 26</td>
 </tr>
 <tr>
@@ -668,13 +647,6 @@ See [CONTRIBUTING.md](./CONTRIBUTING.md) to add or edit roles.
 <td>11 Oct 26</td>
 </tr>
 <tr>
-<td><strong>Telarix (TOMIA / Lumine Group)</strong></td>
-<td>GSOC Engineer</td>
-<td>Bengaluru</td>
-<td align="center"><a href="https://luminegrp.wd3.myworkdayjobs.com/TOMIA/job/Remote-Bengaluru-India/GSOC-Engineer_JR107870"><img alt="Apply" src="https://img.shields.io/badge/Apply-0E7C7B?style=for-the-badge&logoColor=white"></a></td>
-<td>11 Oct 26</td>
-</tr>
-<tr>
 <td><strong>Valeo</strong></td>
 <td>Executive / Sr. Executive - Electrical Maintenance Engineer</td>
 <td>Pune</td>
@@ -763,13 +735,6 @@ See [CONTRIBUTING.md](./CONTRIBUTING.md) to add or edit roles.
 <td>Apprentice - CPRL (Chemical Process Research Lab, Generics R&amp;D)</td>
 <td>Mumbai</td>
 <td align="center"><a href="https://usvcareers.peoplestrong.com/job/detail/USV_-C_1889598?Link=Linkedin"><img alt="Apply" src="https://img.shields.io/badge/Apply-0E7C7B?style=for-the-badge&logoColor=white"></a></td>
-<td>11 Oct 26</td>
-</tr>
-<tr>
-<td><strong>Honeywell</strong></td>
-<td>Systems Engr I</td>
-<td>Chennai</td>
-<td align="center"><a href="https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/157506?utm_medium=jobboard&amp;utm_source=linkedin"><img alt="Apply" src="https://img.shields.io/badge/Apply-0E7C7B?style=for-the-badge&logoColor=white"></a></td>
 <td>11 Oct 26</td>
 </tr>
 <tr>
@@ -948,13 +913,6 @@ See [CONTRIBUTING.md](./CONTRIBUTING.md) to add or edit roles.
 <td>09 Sep 26</td>
 </tr>
 <tr>
-<td><strong>Datavail</strong></td>
-<td>Junior Developer - EPM</td>
-<td>Hyderabad</td>
-<td align="center"><a href="https://eifn.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ExternalCareerSite/job/1894/"><img alt="Apply" src="https://img.shields.io/badge/Apply-0E7C7B?style=for-the-badge&logoColor=white"></a></td>
-<td>09 Sep 26</td>
-</tr>
-<tr>
 <td><strong>Gharpayy</strong></td>
 <td>Full Stack Development Internship<br><small>Node.js, Next.js</small></td>
 <td>Bengaluru</td>
@@ -1059,7 +1017,7 @@ See [CONTRIBUTING.md](./CONTRIBUTING.md) to add or edit roles.
 ---
 
 <details>
-<summary><b>🔒 Closed roles (165)</b> <small>— click to expand</small></summary>
+<summary><b>🔒 Closed roles (171)</b> <small>— click to expand</small></summary>
 
 <small>These postings are no longer accepting applications but are kept for reference and possible re-openings.</small>
 
@@ -1074,6 +1032,20 @@ See [CONTRIBUTING.md](./CONTRIBUTING.md) to add or edit roles.
 </tr>
 </thead>
 <tbody>
+<tr>
+<td><strong>Plum HQ</strong></td>
+<td>Business Development Associate ( Personal Insurance, Remote) 🔒</td>
+<td>Bengaluru<br>Karnataka<br>India</td>
+<td align="center"><a href="https://careers.kula.ai/plumhq/70770"><img alt="Apply" src="https://img.shields.io/badge/Apply-0E7C7B?style=for-the-badge&logoColor=white"></a></td>
+<td>15 Dec 26</td>
+</tr>
+<tr>
+<td><strong>Groww</strong></td>
+<td>Surveillance Associate 🔒</td>
+<td>Mumbai</td>
+<td align="center"><a href="https://www.instahyre.com/job-568385-surveillance-associate-at-groww-2-mumbai/"><img alt="Apply" src="https://img.shields.io/badge/Apply-0E7C7B?style=for-the-badge&logoColor=white"></a></td>
+<td>10 Dec 26</td>
+</tr>
 <tr>
 <td><strong>BlackBuck</strong></td>
 <td>Customer Relationship Officer 🔒</td>
@@ -1129,6 +1101,13 @@ See [CONTRIBUTING.md](./CONTRIBUTING.md) to add or edit roles.
 <td>Bengaluru<br>IN</td>
 <td align="center"><a href="https://in.linkedin.com/jobs/view/payroll-executive-at-k12-techno-services-pvt-ltd-4492912085"><img alt="Apply" src="https://img.shields.io/badge/Apply-0E7C7B?style=for-the-badge&logoColor=white"></a></td>
 <td>21 Nov 26</td>
+</tr>
+<tr>
+<td><strong>Orange Health Labs</strong></td>
+<td>Sales Operations Associate 🔒</td>
+<td>Bengaluru<br>Karnataka<br>India; Karnataka<br>India</td>
+<td align="center"><a href="https://orangehealth.darwinbox.in/ms/candidatev2/main/careers/jobDetails/a6afefeae8e5fd"><img alt="Apply" src="https://img.shields.io/badge/Apply-0E7C7B?style=for-the-badge&logoColor=white"></a></td>
+<td>20 Nov 26</td>
 </tr>
 <tr>
 <td><strong>NVIDIA</strong></td>
@@ -1481,6 +1460,13 @@ See [CONTRIBUTING.md](./CONTRIBUTING.md) to add or edit roles.
 <td>11 Oct 26</td>
 </tr>
 <tr>
+<td><strong>Telarix (TOMIA / Lumine Group)</strong></td>
+<td>GSOC Engineer 🔒</td>
+<td>Bengaluru</td>
+<td align="center"><a href="https://luminegrp.wd3.myworkdayjobs.com/TOMIA/job/Remote-Bengaluru-India/GSOC-Engineer_JR107870"><img alt="Apply" src="https://img.shields.io/badge/Apply-0E7C7B?style=for-the-badge&logoColor=white"></a></td>
+<td>11 Oct 26</td>
+</tr>
+<tr>
 <td><strong>SITA</strong></td>
 <td>Apprentice - IT Service Desk / Network Support 🔒</td>
 <td>Delhi</td>
@@ -1611,6 +1597,13 @@ See [CONTRIBUTING.md](./CONTRIBUTING.md) to add or edit roles.
 <td>Associate Engineer - Engineering Change Management 🔒</td>
 <td>Chennai</td>
 <td align="center"><a href="https://flextronics.wd1.myworkdayjobs.com/Careers/job/India-Chennai/Associate-Engineer---Engineering-Change-Management_WD229483?source=LinkedIn_Slots"><img alt="Apply" src="https://img.shields.io/badge/Apply-0E7C7B?style=for-the-badge&logoColor=white"></a></td>
+<td>11 Oct 26</td>
+</tr>
+<tr>
+<td><strong>Honeywell</strong></td>
+<td>Systems Engr I 🔒</td>
+<td>Chennai</td>
+<td align="center"><a href="https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/157506?utm_medium=jobboard&amp;utm_source=linkedin"><img alt="Apply" src="https://img.shields.io/badge/Apply-0E7C7B?style=for-the-badge&logoColor=white"></a></td>
 <td>11 Oct 26</td>
 </tr>
 <tr>
@@ -2024,6 +2017,13 @@ See [CONTRIBUTING.md](./CONTRIBUTING.md) to add or edit roles.
 <td>Associate Information Security and Compliance 🔒</td>
 <td>Mumbai</td>
 <td align="center"><a href="https://eifn.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ExternalCareerSite/job/1868/"><img alt="Apply" src="https://img.shields.io/badge/Apply-0E7C7B?style=for-the-badge&logoColor=white"></a></td>
+<td>09 Sep 26</td>
+</tr>
+<tr>
+<td>↳</td>
+<td>Junior Developer - EPM 🔒</td>
+<td>Hyderabad</td>
+<td align="center"><a href="https://eifn.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ExternalCareerSite/job/1894/"><img alt="Apply" src="https://img.shields.io/badge/Apply-0E7C7B?style=for-the-badge&logoColor=white"></a></td>
 <td>09 Sep 26</td>
 </tr>
 <tr>
