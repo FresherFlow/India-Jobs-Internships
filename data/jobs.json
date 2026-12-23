@@ -6220,6 +6220,24 @@
       "tags": [],
       "requiredSkills": [],
       "allowedPassoutYears": []
+    },
+    {
+      "id": "job_4bep8l",
+      "title": "Veterinarian",
+      "company": "Vetic",
+      "type": "JOB",
+      "status": "PUBLISHED",
+      "locations": [
+        "Mumbai",
+        "IN"
+      ],
+      "workMode": "ONSITE",
+      "applyLink": "https://in.linkedin.com/jobs/view/veterinarian-at-vetic-4504456638",
+      "dateAdded": "2026-12-23",
+      "addedAt": "2026-12-23T04:27:19.062Z",
+      "tags": [],
+      "requiredSkills": [],
+      "allowedPassoutYears": []
     }
   ]
 }
