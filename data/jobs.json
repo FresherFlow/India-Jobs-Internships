@@ -6238,6 +6238,25 @@
       "tags": [],
       "requiredSkills": [],
       "allowedPassoutYears": []
+    },
+    {
+      "id": "job_omxi5w",
+      "title": "AI-Native Software Engineer, Paid Expert Panel ($200/hr)",
+      "company": "Ethos",
+      "type": "JOB",
+      "status": "PUBLISHED",
+      "locations": [
+        "Mumbai",
+        "Maharashtra",
+        "India"
+      ],
+      "workMode": "ONSITE",
+      "applyLink": "https://in.linkedin.com/jobs/view/ai-native-software-engineer-paid-expert-panel-%24200-hr-at-begun-4497732169",
+      "dateAdded": "2026-12-23",
+      "addedAt": "2026-12-23T13:01:04.077Z",
+      "tags": [],
+      "requiredSkills": [],
+      "allowedPassoutYears": []
     }
   ]
 }
