@@ -1,6 +1,6 @@
 # India Jobs and Internships
 
-![Jobs](https://img.shields.io/badge/Jobs-109-2E7D32) ![Internships](https://img.shields.io/badge/Internships-37-E86A1C) ![Updated](https://img.shields.io/badge/Updated-24_Dec_26-777777) [![Site](https://img.shields.io/badge/Site-live-2E7D32)](https://fresherflow.github.io/India-Jobs-Internships/) [![Data](https://img.shields.io/badge/Data-json-4A3BAA)](https://github.com/FresherFlow/India-Jobs-Internships/blob/main/data/jobs.json) [![Contribute](https://img.shields.io/badge/Contribute-add_a_role-E86A1C)](https://github.com/FresherFlow/India-Jobs-Internships/issues/new?template=new_role.yaml)
+![Jobs](https://img.shields.io/badge/Jobs-107-2E7D32) ![Internships](https://img.shields.io/badge/Internships-36-E86A1C) ![Updated](https://img.shields.io/badge/Updated-24_Dec_26-777777) [![Site](https://img.shields.io/badge/Site-live-2E7D32)](https://fresherflow.github.io/India-Jobs-Internships/) [![Data](https://img.shields.io/badge/Data-json-4A3BAA)](https://github.com/FresherFlow/India-Jobs-Internships/blob/main/data/jobs.json) [![Contribute](https://img.shields.io/badge/Contribute-add_a_role-E86A1C)](https://github.com/FresherFlow/India-Jobs-Internships/issues/new?template=new_role.yaml)
 
 **Live site: https://fresherflow.github.io/India-Jobs-Internships/**
 
@@ -262,13 +262,6 @@ See [CONTRIBUTING.md](./CONTRIBUTING.md) to add or edit roles.
 <td>04 Dec 26</td>
 </tr>
 <tr>
-<td><strong>Orange Health Labs</strong></td>
-<td>Intern- Dispatch Officer</td>
-<td>Bengaluru<br>Karnataka<br>India</td>
-<td align="center"><a href="https://orangehealth.darwinbox.in/ms/candidatev2/main/careers/jobDetails/a6b1027d1eac43"><img alt="Apply" src="https://img.shields.io/badge/Apply-0E7C7B?style=for-the-badge&logoColor=white"></a></td>
-<td>04 Dec 26</td>
-</tr>
-<tr>
 <td><strong>Sigmoid</strong></td>
 <td>Sales Operation</td>
 <td>Bengaluru<br>Karnataka<br>India</td>
@@ -372,13 +365,6 @@ See [CONTRIBUTING.md](./CONTRIBUTING.md) to add or edit roles.
 <td>India<br>Karnataka<br>Bangalore</td>
 <td align="center"><a href="https://apply.careers.microsoft.com/careers/job/1970393557073138"><img alt="Apply" src="https://img.shields.io/badge/Apply-0E7C7B?style=for-the-badge&logoColor=white"></a></td>
 <td>20 Nov 26</td>
-</tr>
-<tr>
-<td><strong>BlackBuck</strong></td>
-<td>Telesales Executive</td>
-<td>Kolkata</td>
-<td align="center"><a href="https://www.instahyre.com/job-477675-telesales-executive-at-blackbuck-kolkata/"><img alt="Apply" src="https://img.shields.io/badge/Apply-0E7C7B?style=for-the-badge&logoColor=white"></a></td>
-<td>18 Nov 26</td>
 </tr>
 <tr>
 <td><strong>Evidence</strong></td>
@@ -962,13 +948,6 @@ See [CONTRIBUTING.md](./CONTRIBUTING.md) to add or edit roles.
 <td>09 Sep 26</td>
 </tr>
 <tr>
-<td><strong>CorroHealth</strong></td>
-<td>Fresher Trainee HIM</td>
-<td>Noida</td>
-<td align="center"><a href="https://corrohealth.wd1.myworkdayjobs.com/CorroHealthIndia/job/Noida-Luminaire/Fresher-Trainee-HIM_JR105752"><img alt="Apply" src="https://img.shields.io/badge/Apply-0E7C7B?style=for-the-badge&logoColor=white"></a></td>
-<td>09 Sep 26</td>
-</tr>
-<tr>
 <td><strong>DXC Technology</strong></td>
 <td>Analyst III Infrastructure Services</td>
 <td>Bengaluru</td>
@@ -1052,7 +1031,7 @@ See [CONTRIBUTING.md](./CONTRIBUTING.md) to add or edit roles.
 ---
 
 <details>
-<summary><b>🔒 Closed roles (172)</b> <small>— click to expand</small></summary>
+<summary><b>🔒 Closed roles (175)</b> <small>— click to expand</small></summary>
 
 <small>These postings are no longer accepting applications but are kept for reference and possible re-openings.</small>
 
@@ -1103,6 +1082,13 @@ See [CONTRIBUTING.md](./CONTRIBUTING.md) to add or edit roles.
 <td>05 Dec 26</td>
 </tr>
 <tr>
+<td><strong>Orange Health Labs</strong></td>
+<td>Intern- Dispatch Officer 🔒</td>
+<td>Bengaluru<br>Karnataka<br>India</td>
+<td align="center"><a href="https://orangehealth.darwinbox.in/ms/candidatev2/main/careers/jobDetails/a6b1027d1eac43"><img alt="Apply" src="https://img.shields.io/badge/Apply-0E7C7B?style=for-the-badge&logoColor=white"></a></td>
+<td>04 Dec 26</td>
+</tr>
+<tr>
 <td><strong>apna</strong></td>
 <td>Operations &amp; Quality Associate 🔒</td>
 <td>India</td>
@@ -1150,6 +1136,13 @@ See [CONTRIBUTING.md](./CONTRIBUTING.md) to add or edit roles.
 <td>Bengaluru<br>Karnataka<br>India; Karnataka<br>India</td>
 <td align="center"><a href="https://orangehealth.darwinbox.in/ms/candidatev2/main/careers/jobDetails/a6afefeae8e5fd"><img alt="Apply" src="https://img.shields.io/badge/Apply-0E7C7B?style=for-the-badge&logoColor=white"></a></td>
 <td>20 Nov 26</td>
+</tr>
+<tr>
+<td><strong>BlackBuck</strong></td>
+<td>Telesales Executive 🔒</td>
+<td>Kolkata</td>
+<td align="center"><a href="https://www.instahyre.com/job-477675-telesales-executive-at-blackbuck-kolkata/"><img alt="Apply" src="https://img.shields.io/badge/Apply-0E7C7B?style=for-the-badge&logoColor=white"></a></td>
+<td>18 Nov 26</td>
 </tr>
 <tr>
 <td><strong>NVIDIA</strong></td>
@@ -2094,6 +2087,13 @@ See [CONTRIBUTING.md](./CONTRIBUTING.md) to add or edit roles.
 <td>Central Operations Support Executive, IN External Fulfillment 🔒</td>
 <td>Karnataka</td>
 <td align="center"><a href="https://www.amazon.jobs/en/jobs/10449085/central-operations-support-executive-in-external-fulfillment"><img alt="Apply" src="https://img.shields.io/badge/Apply-0E7C7B?style=for-the-badge&logoColor=white"></a></td>
+<td>09 Sep 26</td>
+</tr>
+<tr>
+<td><strong>CorroHealth</strong></td>
+<td>Fresher Trainee HIM 🔒</td>
+<td>Noida</td>
+<td align="center"><a href="https://corrohealth.wd1.myworkdayjobs.com/CorroHealthIndia/job/Noida-Luminaire/Fresher-Trainee-HIM_JR105752"><img alt="Apply" src="https://img.shields.io/badge/Apply-0E7C7B?style=for-the-badge&logoColor=white"></a></td>
 <td>09 Sep 26</td>
 </tr>
 <tr>
