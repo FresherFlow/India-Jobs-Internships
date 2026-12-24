@@ -6293,6 +6293,25 @@
       "tags": [],
       "requiredSkills": [],
       "allowedPassoutYears": []
+    },
+    {
+      "id": "job_3kzjx9",
+      "title": "Domain SME - Banking & Financial Services",
+      "company": "Aivar Innovations",
+      "type": "JOB",
+      "status": "PUBLISHED",
+      "locations": [
+        "Mumbai",
+        "MH",
+        "India"
+      ],
+      "workMode": "ONSITE",
+      "applyLink": "https://aivarinnovations.keka.com/careers/jobdetails/151043",
+      "dateAdded": "2026-12-24",
+      "addedAt": "2026-12-24T22:27:42.014Z",
+      "tags": [],
+      "requiredSkills": [],
+      "allowedPassoutYears": []
     }
   ]
 }
