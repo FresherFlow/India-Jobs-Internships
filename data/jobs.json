@@ -6257,6 +6257,25 @@
       "tags": [],
       "requiredSkills": [],
       "allowedPassoutYears": []
+    },
+    {
+      "id": "job_3bacj5",
+      "title": "Admission Counsellor",
+      "company": "apna",
+      "type": "JOB",
+      "status": "PUBLISHED",
+      "locations": [
+        "Deoghar",
+        "Jharkhand",
+        "India"
+      ],
+      "workMode": "ONSITE",
+      "applyLink": "https://apply.workable.com/j/6626954D09",
+      "dateAdded": "2026-12-24",
+      "addedAt": "2026-12-24T04:34:04.639Z",
+      "tags": [],
+      "requiredSkills": [],
+      "allowedPassoutYears": []
     }
   ]
 }
