@@ -1,6 +1,6 @@
 # India Jobs and Internships
 
-![Jobs](https://img.shields.io/badge/Jobs-109-2E7D32) ![Internships](https://img.shields.io/badge/Internships-36-E86A1C) ![Updated](https://img.shields.io/badge/Updated-24_Dec_26-777777) [![Site](https://img.shields.io/badge/Site-live-2E7D32)](https://fresherflow.github.io/India-Jobs-Internships/) [![Data](https://img.shields.io/badge/Data-json-4A3BAA)](https://github.com/FresherFlow/India-Jobs-Internships/blob/main/data/jobs.json) [![Contribute](https://img.shields.io/badge/Contribute-add_a_role-E86A1C)](https://github.com/FresherFlow/India-Jobs-Internships/issues/new?template=new_role.yaml)
+![Jobs](https://img.shields.io/badge/Jobs-108-2E7D32) ![Internships](https://img.shields.io/badge/Internships-35-E86A1C) ![Updated](https://img.shields.io/badge/Updated-25_Dec_26-777777) [![Site](https://img.shields.io/badge/Site-live-2E7D32)](https://fresherflow.github.io/India-Jobs-Internships/) [![Data](https://img.shields.io/badge/Data-json-4A3BAA)](https://github.com/FresherFlow/India-Jobs-Internships/blob/main/data/jobs.json) [![Contribute](https://img.shields.io/badge/Contribute-add_a_role-E86A1C)](https://github.com/FresherFlow/India-Jobs-Internships/issues/new?template=new_role.yaml)
 
 **Live site: https://fresherflow.github.io/India-Jobs-Internships/**
 
@@ -78,13 +78,6 @@ See [CONTRIBUTING.md](./CONTRIBUTING.md) to add or edit roles.
 <td>Noida<br>UP<br>IN<br>IN; Bengaluru<br>KA</td>
 <td align="center"><a href="https://app.eightfold.ai/careers/job/68765748388"><img alt="Apply" src="https://img.shields.io/badge/Apply-0E7C7B?style=for-the-badge&logoColor=white"></a></td>
 <td>22 Dec 26</td>
-</tr>
-<tr>
-<td><strong>Microsoft</strong></td>
-<td>Business Program Management Apprentice</td>
-<td>India<br>Haryana<br>Gurgaon</td>
-<td align="center"><a href="https://apply.careers.microsoft.com/careers/job/1970393557139128"><img alt="Apply" src="https://img.shields.io/badge/Apply-0E7C7B?style=for-the-badge&logoColor=white"></a></td>
-<td>21 Dec 26</td>
 </tr>
 <tr>
 <td><strong>Ethos</strong></td>
@@ -717,13 +710,6 @@ See [CONTRIBUTING.md](./CONTRIBUTING.md) to add or edit roles.
 <td>11 Oct 26</td>
 </tr>
 <tr>
-<td><strong>Xynvia</strong></td>
-<td>Full-Stack Developer Intern</td>
-<td>Kozhikode</td>
-<td align="center"><a href="https://xynvia.com/careers/full-stack-developer-intern/"><img alt="Apply" src="https://img.shields.io/badge/Apply-0E7C7B?style=for-the-badge&logoColor=white"></a></td>
-<td>11 Oct 26</td>
-</tr>
-<tr>
 <td><strong>Nevrio Technologies</strong></td>
 <td>MERN Stack Developer (Fresher)</td>
 <td>Multiple locations</td>
@@ -1045,7 +1031,7 @@ See [CONTRIBUTING.md](./CONTRIBUTING.md) to add or edit roles.
 ---
 
 <details>
-<summary><b>🔒 Closed roles (175)</b> <small>— click to expand</small></summary>
+<summary><b>🔒 Closed roles (177)</b> <small>— click to expand</small></summary>
 
 <small>These postings are no longer accepting applications but are kept for reference and possible re-openings.</small>
 
@@ -1066,6 +1052,13 @@ See [CONTRIBUTING.md](./CONTRIBUTING.md) to add or edit roles.
 <td>IND Bangalore KA</td>
 <td align="center"><a href="https://haier.wd3.myworkdayjobs.com/GE_Appliances/job/IND-Bangalore-KA/Co-op-Intern_REQ-26671?source=LinkedIn"><img alt="Apply" src="https://img.shields.io/badge/Apply-0E7C7B?style=for-the-badge&logoColor=white"></a></td>
 <td>22 Dec 26</td>
+</tr>
+<tr>
+<td><strong>Microsoft</strong></td>
+<td>Business Program Management Apprentice 🔒</td>
+<td>India<br>Haryana<br>Gurgaon</td>
+<td align="center"><a href="https://apply.careers.microsoft.com/careers/job/1970393557139128"><img alt="Apply" src="https://img.shields.io/badge/Apply-0E7C7B?style=for-the-badge&logoColor=white"></a></td>
+<td>21 Dec 26</td>
 </tr>
 <tr>
 <td><strong>Plum HQ</strong></td>
@@ -1604,6 +1597,13 @@ See [CONTRIBUTING.md](./CONTRIBUTING.md) to add or edit roles.
 <td>Engineer - Layout 🔒</td>
 <td>Chennai</td>
 <td align="center"><a href="https://kone.wd3.myworkdayjobs.com/Careers/job/Chennai-ITECKBS/Engineer---Layout_R0665134/?source=Linkedin"><img alt="Apply" src="https://img.shields.io/badge/Apply-0E7C7B?style=for-the-badge&logoColor=white"></a></td>
+<td>11 Oct 26</td>
+</tr>
+<tr>
+<td><strong>Xynvia</strong></td>
+<td>Full-Stack Developer Intern 🔒</td>
+<td>Kozhikode</td>
+<td align="center"><a href="https://xynvia.com/careers/full-stack-developer-intern/"><img alt="Apply" src="https://img.shields.io/badge/Apply-0E7C7B?style=for-the-badge&logoColor=white"></a></td>
 <td>11 Oct 26</td>
 </tr>
 <tr>
