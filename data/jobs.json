@@ -6347,6 +6347,23 @@
       "tags": [],
       "requiredSkills": [],
       "allowedPassoutYears": []
+    },
+    {
+      "id": "job_4mqtyz",
+      "title": "Expert Opportunity - Native Kutchi Speaker ($20/hr)",
+      "company": "Ethos",
+      "type": "JOB",
+      "status": "PUBLISHED",
+      "locations": [
+        "India"
+      ],
+      "workMode": "ONSITE",
+      "applyLink": "https://in.linkedin.com/jobs/view/expert-opportunity-native-kutchi-speaker-%2420-hr-at-begun-4498910839",
+      "dateAdded": "2026-12-26",
+      "addedAt": "2026-12-26T21:19:15.976Z",
+      "tags": [],
+      "requiredSkills": [],
+      "allowedPassoutYears": []
     }
   ]
 }
