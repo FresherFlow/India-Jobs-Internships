@@ -1,6 +1,6 @@
 # India Jobs and Internships
 
-![Jobs](https://img.shields.io/badge/Jobs-110-2E7D32) ![Internships](https://img.shields.io/badge/Internships-35-E86A1C) ![Updated](https://img.shields.io/badge/Updated-25_Dec_26-777777) [![Site](https://img.shields.io/badge/Site-live-2E7D32)](https://fresherflow.github.io/India-Jobs-Internships/) [![Data](https://img.shields.io/badge/Data-json-4A3BAA)](https://github.com/FresherFlow/India-Jobs-Internships/blob/main/data/jobs.json) [![Contribute](https://img.shields.io/badge/Contribute-add_a_role-E86A1C)](https://github.com/FresherFlow/India-Jobs-Internships/issues/new?template=new_role.yaml)
+![Jobs](https://img.shields.io/badge/Jobs-108-2E7D32) ![Internships](https://img.shields.io/badge/Internships-35-E86A1C) ![Updated](https://img.shields.io/badge/Updated-26_Dec_26-777777) [![Site](https://img.shields.io/badge/Site-live-2E7D32)](https://fresherflow.github.io/India-Jobs-Internships/) [![Data](https://img.shields.io/badge/Data-json-4A3BAA)](https://github.com/FresherFlow/India-Jobs-Internships/blob/main/data/jobs.json) [![Contribute](https://img.shields.io/badge/Contribute-add_a_role-E86A1C)](https://github.com/FresherFlow/India-Jobs-Internships/issues/new?template=new_role.yaml)
 
 **Live site: https://fresherflow.github.io/India-Jobs-Internships/**
 
@@ -259,13 +259,6 @@ See [CONTRIBUTING.md](./CONTRIBUTING.md) to add or edit roles.
 <td>Technical Executive</td>
 <td>India&gt;MAHARASHTRA&gt;Buldhana&gt;Buldhana</td>
 <td align="center"><a href="https://isfcareer.peoplestrong.com/job/detail/HIN_TE_1946376"><img alt="Apply" src="https://img.shields.io/badge/Apply-0E7C7B?style=for-the-badge&logoColor=white"></a></td>
-<td>05 Dec 26</td>
-</tr>
-<tr>
-<td><strong>Groww</strong></td>
-<td>Associate - Influencer Marketing</td>
-<td>Bangalore</td>
-<td align="center"><a href="https://www.instahyre.com/job-532701-associate-influencer-marketing-at-groww-2-bangalore/"><img alt="Apply" src="https://img.shields.io/badge/Apply-0E7C7B?style=for-the-badge&logoColor=white"></a></td>
 <td>05 Dec 26</td>
 </tr>
 <tr>
@@ -554,13 +547,6 @@ See [CONTRIBUTING.md](./CONTRIBUTING.md) to add or edit roles.
 <td>Mumbai<br>Maharashtra<br>India</td>
 <td align="center"><a href="https://purplle.turbohire.co/job/publicjobs/VKW3HnbpGAmxsyBQE2oEL9J0_Iupbf%2FNfxD6XJUeQgtegDnnD4JTIjZGMJv1amek"><img alt="Apply" src="https://img.shields.io/badge/Apply-0E7C7B?style=for-the-badge&logoColor=white"></a></td>
 <td>27 Oct 26</td>
-</tr>
-<tr>
-<td><strong>Canonical</strong></td>
-<td>Web Frontend Engineer - JS, CSS, React, Flutter</td>
-<td>Anywhere</td>
-<td align="center"><a href="https://jobicy.com/jobs/149527-web-frontend-engineer-js-css-react-flutter"><img alt="Apply" src="https://img.shields.io/badge/Apply-0E7C7B?style=for-the-badge&logoColor=white"></a></td>
-<td>24 Oct 26</td>
 </tr>
 <tr>
 <td><strong>Bybit</strong></td>
@@ -1045,7 +1031,7 @@ See [CONTRIBUTING.md](./CONTRIBUTING.md) to add or edit roles.
 ---
 
 <details>
-<summary><b>🔒 Closed roles (177)</b> <small>— click to expand</small></summary>
+<summary><b>🔒 Closed roles (179)</b> <small>— click to expand</small></summary>
 
 <small>These postings are no longer accepting applications but are kept for reference and possible re-openings.</small>
 
@@ -1094,6 +1080,13 @@ See [CONTRIBUTING.md](./CONTRIBUTING.md) to add or edit roles.
 <td>Wardha</td>
 <td align="center"><a href="https://www.instahyre.com/job-548062-customer-relationship-officer-at-blackbuck-wardha/"><img alt="Apply" src="https://img.shields.io/badge/Apply-0E7C7B?style=for-the-badge&logoColor=white"></a></td>
 <td>06 Dec 26</td>
+</tr>
+<tr>
+<td><strong>Groww</strong></td>
+<td>Associate - Influencer Marketing 🔒</td>
+<td>Bangalore</td>
+<td align="center"><a href="https://www.instahyre.com/job-532701-associate-influencer-marketing-at-groww-2-bangalore/"><img alt="Apply" src="https://img.shields.io/badge/Apply-0E7C7B?style=for-the-badge&logoColor=white"></a></td>
+<td>05 Dec 26</td>
 </tr>
 <tr>
 <td><strong>BharatPe</strong></td>
@@ -1283,6 +1276,13 @@ See [CONTRIBUTING.md](./CONTRIBUTING.md) to add or edit roles.
 <td>Bengaluru</td>
 <td align="center"><a href="https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4746959005"><img alt="Apply" src="https://img.shields.io/badge/Apply-0E7C7B?style=for-the-badge&logoColor=white"></a></td>
 <td>26 Oct 26</td>
+</tr>
+<tr>
+<td><strong>Canonical</strong></td>
+<td>Web Frontend Engineer - JS, CSS, React, Flutter 🔒</td>
+<td>Anywhere</td>
+<td align="center"><a href="https://jobicy.com/jobs/149527-web-frontend-engineer-js-css-react-flutter"><img alt="Apply" src="https://img.shields.io/badge/Apply-0E7C7B?style=for-the-badge&logoColor=white"></a></td>
+<td>24 Oct 26</td>
 </tr>
 <tr>
 <td><strong>K12 Techno Services</strong></td>
