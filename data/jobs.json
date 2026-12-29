@@ -6364,6 +6364,26 @@
       "tags": [],
       "requiredSkills": [],
       "allowedPassoutYears": []
+    },
+    {
+      "id": "job_pfp5eo",
+      "title": "Trainee",
+      "company": "PhysicsWallah",
+      "type": "JOB",
+      "status": "PUBLISHED",
+      "locations": [
+        "Studio – Noida(Pegasus Tower) – UP",
+        "Noida",
+        "Uttar Pradesh",
+        "India"
+      ],
+      "workMode": "ONSITE",
+      "applyLink": "https://pwhr.darwinbox.in/ms/candidatev2/a62d7a6e288992/careers/jobDetails/a6b32431faaff0",
+      "dateAdded": "2026-12-29",
+      "addedAt": "2026-12-29T01:27:17.490Z",
+      "tags": [],
+      "requiredSkills": [],
+      "allowedPassoutYears": []
     }
   ]
 }
