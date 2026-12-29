@@ -6384,6 +6384,25 @@
       "tags": [],
       "requiredSkills": [],
       "allowedPassoutYears": []
+    },
+    {
+      "id": "job_ul6odo",
+      "title": "Product Analyst - Intern",
+      "company": "ixigo",
+      "type": "INTERNSHIP",
+      "status": "PUBLISHED",
+      "locations": [
+        "Gurugram",
+        "Haryana",
+        "India"
+      ],
+      "workMode": "ONSITE",
+      "applyLink": "https://jobs.smartrecruiters.com/ixigo/744000169097389-product-analyst-intern",
+      "dateAdded": "2026-12-29",
+      "addedAt": "2026-12-29T14:26:32.311Z",
+      "tags": [],
+      "requiredSkills": [],
+      "allowedPassoutYears": []
     }
   ]
 }
