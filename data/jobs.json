@@ -6441,6 +6441,25 @@
       "tags": [],
       "requiredSkills": [],
       "allowedPassoutYears": []
+    },
+    {
+      "id": "job_a6rixg",
+      "title": "SME - Hotels Backend Operations",
+      "company": "ixigo",
+      "type": "JOB",
+      "status": "PUBLISHED",
+      "locations": [
+        "Gurugram",
+        "Haryana",
+        "India"
+      ],
+      "workMode": "ONSITE",
+      "applyLink": "https://jobs.smartrecruiters.com/ixigo/744000169389199-sme-hotels-backend-operations",
+      "dateAdded": "2026-12-30",
+      "addedAt": "2026-12-30T23:12:49.465Z",
+      "tags": [],
+      "requiredSkills": [],
+      "allowedPassoutYears": []
     }
   ]
 }
