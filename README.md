@@ -1,6 +1,6 @@
 # India Jobs and Internships
 
-![Jobs](https://img.shields.io/badge/Jobs-109-2E7D32) ![Internships](https://img.shields.io/badge/Internships-36-E86A1C) ![Updated](https://img.shields.io/badge/Updated-29_Dec_26-777777) [![Site](https://img.shields.io/badge/Site-live-2E7D32)](https://fresherflow.github.io/India-Jobs-Internships/) [![Data](https://img.shields.io/badge/Data-json-4A3BAA)](https://github.com/FresherFlow/India-Jobs-Internships/blob/main/data/jobs.json) [![Contribute](https://img.shields.io/badge/Contribute-add_a_role-E86A1C)](https://github.com/FresherFlow/India-Jobs-Internships/issues/new?template=new_role.yaml)
+![Jobs](https://img.shields.io/badge/Jobs-106-2E7D32) ![Internships](https://img.shields.io/badge/Internships-36-E86A1C) ![Updated](https://img.shields.io/badge/Updated-30_Dec_26-777777) [![Site](https://img.shields.io/badge/Site-live-2E7D32)](https://fresherflow.github.io/India-Jobs-Internships/) [![Data](https://img.shields.io/badge/Data-json-4A3BAA)](https://github.com/FresherFlow/India-Jobs-Internships/blob/main/data/jobs.json) [![Contribute](https://img.shields.io/badge/Contribute-add_a_role-E86A1C)](https://github.com/FresherFlow/India-Jobs-Internships/issues/new?template=new_role.yaml)
 
 **Live site: https://fresherflow.github.io/India-Jobs-Internships/**
 
@@ -106,13 +106,6 @@ See [CONTRIBUTING.md](./CONTRIBUTING.md) to add or edit roles.
 <td>Mumbai<br>IN</td>
 <td align="center"><a href="https://in.linkedin.com/jobs/view/veterinarian-at-vetic-4504456638"><img alt="Apply" src="https://img.shields.io/badge/Apply-0E7C7B?style=for-the-badge&logoColor=white"></a></td>
 <td>23 Dec 26</td>
-</tr>
-<tr>
-<td><strong>MedGenome</strong></td>
-<td>Information Technology Help Desk Coordinator</td>
-<td>Bengaluru<br>IN</td>
-<td align="center"><a href="https://in.linkedin.com/jobs/view/information-technology-help-desk-coordinator-at-medgenome-4504445657"><img alt="Apply" src="https://img.shields.io/badge/Apply-0E7C7B?style=for-the-badge&logoColor=white"></a></td>
-<td>22 Dec 26</td>
 </tr>
 <tr>
 <td><strong>Eightfold.ai</strong></td>
@@ -332,13 +325,6 @@ See [CONTRIBUTING.md](./CONTRIBUTING.md) to add or edit roles.
 <td>01 Dec 26</td>
 </tr>
 <tr>
-<td><strong>NAT HABIT</strong></td>
-<td>Founder's Office Associate</td>
-<td>Gurugram<br>IN</td>
-<td align="center"><a href="https://in.linkedin.com/jobs/view/founder-s-office-associate-at-nat-habit-4496323219"><img alt="Apply" src="https://img.shields.io/badge/Apply-0E7C7B?style=for-the-badge&logoColor=white"></a></td>
-<td>30 Nov 26</td>
-</tr>
-<tr>
 <td><strong>Sukino Continuum Care</strong></td>
 <td>Caregiver</td>
 <td>Kochi<br>Kerala</td>
@@ -407,13 +393,6 @@ See [CONTRIBUTING.md](./CONTRIBUTING.md) to add or edit roles.
 <td>Bengaluru<br>Karnataka<br>India</td>
 <td align="center"><a href="https://careers.kula.ai/plumhq/69189"><img alt="Apply" src="https://img.shields.io/badge/Apply-0E7C7B?style=for-the-badge&logoColor=white"></a></td>
 <td>18 Nov 26</td>
-</tr>
-<tr>
-<td><strong>apna</strong></td>
-<td>Verification &amp; Onboarding Operations Executive(WFH)</td>
-<td>India</td>
-<td align="center"><a href="https://apply.workable.com/j/E057E98A07"><img alt="Apply" src="https://img.shields.io/badge/Apply-0E7C7B?style=for-the-badge&logoColor=white"></a></td>
-<td>17 Nov 26</td>
 </tr>
 <tr>
 <td><strong>Zopper</strong></td>
@@ -1045,7 +1024,7 @@ See [CONTRIBUTING.md](./CONTRIBUTING.md) to add or edit roles.
 ---
 
 <details>
-<summary><b>🔒 Closed roles (182)</b> <small>— click to expand</small></summary>
+<summary><b>🔒 Closed roles (185)</b> <small>— click to expand</small></summary>
 
 <small>These postings are no longer accepting applications but are kept for reference and possible re-openings.</small>
 
@@ -1060,6 +1039,13 @@ See [CONTRIBUTING.md](./CONTRIBUTING.md) to add or edit roles.
 </tr>
 </thead>
 <tbody>
+<tr>
+<td><strong>MedGenome</strong></td>
+<td>Information Technology Help Desk Coordinator 🔒</td>
+<td>Bengaluru<br>IN</td>
+<td align="center"><a href="https://in.linkedin.com/jobs/view/information-technology-help-desk-coordinator-at-medgenome-4504445657"><img alt="Apply" src="https://img.shields.io/badge/Apply-0E7C7B?style=for-the-badge&logoColor=white"></a></td>
+<td>22 Dec 26</td>
+</tr>
 <tr>
 <td><strong>Haier</strong></td>
 <td>Co Op Intern 🔒</td>
@@ -1129,6 +1115,13 @@ See [CONTRIBUTING.md](./CONTRIBUTING.md) to add or edit roles.
 <td>India</td>
 <td align="center"><a href="https://apply.workable.com/j/EF5BCCAD48"><img alt="Apply" src="https://img.shields.io/badge/Apply-0E7C7B?style=for-the-badge&logoColor=white"></a></td>
 <td>03 Dec 26</td>
+</tr>
+<tr>
+<td><strong>NAT HABIT</strong></td>
+<td>Founder's Office Associate 🔒</td>
+<td>Gurugram<br>IN</td>
+<td align="center"><a href="https://in.linkedin.com/jobs/view/founder-s-office-associate-at-nat-habit-4496323219"><img alt="Apply" src="https://img.shields.io/badge/Apply-0E7C7B?style=for-the-badge&logoColor=white"></a></td>
+<td>30 Nov 26</td>
 </tr>
 <tr>
 <td><strong>Microsoft</strong></td>
@@ -1206,6 +1199,13 @@ See [CONTRIBUTING.md](./CONTRIBUTING.md) to add or edit roles.
 <td>Gurugram<br>IN</td>
 <td align="center"><a href="https://in.linkedin.com/jobs/view/talent-acquisition-intern-at-vetic-4491147837"><img alt="Apply" src="https://img.shields.io/badge/Apply-0E7C7B?style=for-the-badge&logoColor=white"></a></td>
 <td>18 Nov 26</td>
+</tr>
+<tr>
+<td><strong>apna</strong></td>
+<td>Verification &amp; Onboarding Operations Executive(WFH) 🔒</td>
+<td>India</td>
+<td align="center"><a href="https://apply.workable.com/j/E057E98A07"><img alt="Apply" src="https://img.shields.io/badge/Apply-0E7C7B?style=for-the-badge&logoColor=white"></a></td>
+<td>17 Nov 26</td>
 </tr>
 <tr>
 <td><strong>ShareChat</strong></td>
