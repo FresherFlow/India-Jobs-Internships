@@ -6495,6 +6495,25 @@
       "tags": [],
       "requiredSkills": [],
       "allowedPassoutYears": []
+    },
+    {
+      "id": "job_pvcob3",
+      "title": "Admin Executive",
+      "company": "ixigo",
+      "type": "JOB",
+      "status": "PUBLISHED",
+      "locations": [
+        "Bengaluru",
+        "Karnataka",
+        "India"
+      ],
+      "workMode": "ONSITE",
+      "applyLink": "https://jobs.smartrecruiters.com/ixigo/744000169513439-admin-executive",
+      "dateAdded": "2026-12-31",
+      "addedAt": "2026-12-31T23:03:42.901Z",
+      "tags": [],
+      "requiredSkills": [],
+      "allowedPassoutYears": []
     }
   ]
 }
