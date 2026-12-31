@@ -1,6 +1,6 @@
 # India Jobs and Internships
 
-![Jobs](https://img.shields.io/badge/Jobs-107-2E7D32) ![Internships](https://img.shields.io/badge/Internships-36-E86A1C) ![Updated](https://img.shields.io/badge/Updated-30_Dec_26-777777) [![Site](https://img.shields.io/badge/Site-live-2E7D32)](https://fresherflow.github.io/India-Jobs-Internships/) [![Data](https://img.shields.io/badge/Data-json-4A3BAA)](https://github.com/FresherFlow/India-Jobs-Internships/blob/main/data/jobs.json) [![Contribute](https://img.shields.io/badge/Contribute-add_a_role-E86A1C)](https://github.com/FresherFlow/India-Jobs-Internships/issues/new?template=new_role.yaml)
+![Jobs](https://img.shields.io/badge/Jobs-106-2E7D32) ![Internships](https://img.shields.io/badge/Internships-36-E86A1C) ![Updated](https://img.shields.io/badge/Updated-31_Dec_26-777777) [![Site](https://img.shields.io/badge/Site-live-2E7D32)](https://fresherflow.github.io/India-Jobs-Internships/) [![Data](https://img.shields.io/badge/Data-json-4A3BAA)](https://github.com/FresherFlow/India-Jobs-Internships/blob/main/data/jobs.json) [![Contribute](https://img.shields.io/badge/Contribute-add_a_role-E86A1C)](https://github.com/FresherFlow/India-Jobs-Internships/issues/new?template=new_role.yaml)
 
 **Live site: https://fresherflow.github.io/India-Jobs-Internships/**
 
@@ -64,13 +64,6 @@ See [CONTRIBUTING.md](./CONTRIBUTING.md) to add or edit roles.
 <td>India</td>
 <td align="center"><a href="https://in.linkedin.com/jobs/view/expert-opportunity-native-kutchi-speaker-%2420-hr-at-begun-4498910839"><img alt="Apply" src="https://img.shields.io/badge/Apply-0E7C7B?style=for-the-badge&logoColor=white"></a></td>
 <td>26 Dec 26</td>
-</tr>
-<tr>
-<td><strong>K12 Techno Services</strong></td>
-<td>Business Development Associate</td>
-<td>Pimpri Chinchwad<br>IN</td>
-<td align="center"><a href="https://in.linkedin.com/jobs/view/business-development-associate-at-k12-techno-services-pvt-ltd-4504255459"><img alt="Apply" src="https://img.shields.io/badge/Apply-0E7C7B?style=for-the-badge&logoColor=white"></a></td>
-<td>25 Dec 26</td>
 </tr>
 <tr>
 <td><strong>CollectWise</strong></td>
@@ -1031,7 +1024,7 @@ See [CONTRIBUTING.md](./CONTRIBUTING.md) to add or edit roles.
 ---
 
 <details>
-<summary><b>🔒 Closed roles (185)</b> <small>— click to expand</small></summary>
+<summary><b>🔒 Closed roles (186)</b> <small>— click to expand</small></summary>
 
 <small>These postings are no longer accepting applications but are kept for reference and possible re-openings.</small>
 
@@ -1046,6 +1039,13 @@ See [CONTRIBUTING.md](./CONTRIBUTING.md) to add or edit roles.
 </tr>
 </thead>
 <tbody>
+<tr>
+<td><strong>K12 Techno Services</strong></td>
+<td>Business Development Associate 🔒</td>
+<td>Pimpri Chinchwad<br>IN</td>
+<td align="center"><a href="https://in.linkedin.com/jobs/view/business-development-associate-at-k12-techno-services-pvt-ltd-4504255459"><img alt="Apply" src="https://img.shields.io/badge/Apply-0E7C7B?style=for-the-badge&logoColor=white"></a></td>
+<td>25 Dec 26</td>
+</tr>
 <tr>
 <td><strong>MedGenome</strong></td>
 <td>Information Technology Help Desk Coordinator 🔒</td>
