@@ -6478,6 +6478,23 @@
       "tags": [],
       "requiredSkills": [],
       "allowedPassoutYears": []
+    },
+    {
+      "id": "job_cbcw7j",
+      "title": "SE / SSE - Backend",
+      "company": "Oolka",
+      "type": "JOB",
+      "status": "PUBLISHED",
+      "locations": [
+        "Bangalore"
+      ],
+      "workMode": "ONSITE",
+      "applyLink": "https://www.instahyre.com/job-650273-se-sse-backend-at-oolka-bangalore/",
+      "dateAdded": "2026-12-31",
+      "addedAt": "2026-12-31T13:48:47.161Z",
+      "tags": [],
+      "requiredSkills": [],
+      "allowedPassoutYears": []
     }
   ]
 }
