@@ -6460,6 +6460,24 @@
       "tags": [],
       "requiredSkills": [],
       "allowedPassoutYears": []
+    },
+    {
+      "id": "job_8nihim",
+      "title": "Company Secretary",
+      "company": "K12 Techno Services",
+      "type": "JOB",
+      "status": "PUBLISHED",
+      "locations": [
+        "Bengaluru",
+        "IN"
+      ],
+      "workMode": "ONSITE",
+      "applyLink": "https://in.linkedin.com/jobs/view/company-secretary-at-k12-techno-services-pvt-ltd-4507356818",
+      "dateAdded": "2026-12-31",
+      "addedAt": "2026-12-31T13:48:13.253Z",
+      "tags": [],
+      "requiredSkills": [],
+      "allowedPassoutYears": []
     }
   ]
 }
