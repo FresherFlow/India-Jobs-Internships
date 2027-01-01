@@ -6548,6 +6548,23 @@
       "tags": [],
       "requiredSkills": [],
       "allowedPassoutYears": []
+    },
+    {
+      "id": "job_8scfr2",
+      "title": "SME",
+      "company": "Practo",
+      "type": "JOB",
+      "status": "PUBLISHED",
+      "locations": [
+        "Bangalore"
+      ],
+      "workMode": "ONSITE",
+      "applyLink": "https://www.instahyre.com/job-694905-sme-at-practo-bangalore/",
+      "dateAdded": "2027-01-01",
+      "addedAt": "2027-01-01T14:22:32.306Z",
+      "tags": [],
+      "requiredSkills": [],
+      "allowedPassoutYears": []
     }
   ]
 }
