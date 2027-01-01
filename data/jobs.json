@@ -6565,6 +6565,23 @@
       "tags": [],
       "requiredSkills": [],
       "allowedPassoutYears": []
+    },
+    {
+      "id": "job_9lhlg0",
+      "title": "Helios (YC F26) Is Hiring a Founding Engineer in Boston",
+      "company": "Helios",
+      "type": "JOB",
+      "status": "PUBLISHED",
+      "locations": [
+        "Remote"
+      ],
+      "workMode": "ONSITE",
+      "applyLink": "https://www.heliosinc.ai/engineer",
+      "dateAdded": "2027-01-01",
+      "addedAt": "2027-01-01T23:10:00.753Z",
+      "tags": [],
+      "requiredSkills": [],
+      "allowedPassoutYears": []
     }
   ]
 }
