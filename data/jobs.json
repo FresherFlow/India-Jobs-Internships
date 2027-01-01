@@ -6531,6 +6531,23 @@
       "tags": [],
       "requiredSkills": [],
       "allowedPassoutYears": []
+    },
+    {
+      "id": "job_fus8qu",
+      "title": "Process Trainer (Inbound Voice, Chat & SIP Restart)",
+      "company": "Bachatt",
+      "type": "JOB",
+      "status": "PUBLISHED",
+      "locations": [
+        "Gurgaon"
+      ],
+      "workMode": "ONSITE",
+      "applyLink": "https://www.instahyre.com/job-662770-process-trainer-inbound-voice-chat-sip-restart-at-bachatt-gurgaon/",
+      "dateAdded": "2027-01-01",
+      "addedAt": "2027-01-01T04:59:46.303Z",
+      "tags": [],
+      "requiredSkills": [],
+      "allowedPassoutYears": []
     }
   ]
 }
