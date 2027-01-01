@@ -6514,6 +6514,23 @@
       "tags": [],
       "requiredSkills": [],
       "allowedPassoutYears": []
+    },
+    {
+      "id": "job_ic6tq9",
+      "title": "SDE 1",
+      "company": "Groww",
+      "type": "JOB",
+      "status": "PUBLISHED",
+      "locations": [
+        "Bangalore"
+      ],
+      "workMode": "ONSITE",
+      "applyLink": "https://www.instahyre.com/job-655089-sde-1-at-groww-2-bangalore/",
+      "dateAdded": "2027-01-01",
+      "addedAt": "2027-01-01T04:59:17.962Z",
+      "tags": [],
+      "requiredSkills": [],
+      "allowedPassoutYears": []
     }
   ]
 }
