@@ -1,6 +1,6 @@
 # India Jobs and Internships
 
-![Jobs](https://img.shields.io/badge/Jobs-111-2E7D32) ![Internships](https://img.shields.io/badge/Internships-36-E86A1C) ![Updated](https://img.shields.io/badge/Updated-01_Jan_27-777777) [![Site](https://img.shields.io/badge/Site-live-2E7D32)](https://fresherflow.github.io/India-Jobs-Internships/) [![Data](https://img.shields.io/badge/Data-json-4A3BAA)](https://github.com/FresherFlow/India-Jobs-Internships/blob/main/data/jobs.json) [![Contribute](https://img.shields.io/badge/Contribute-add_a_role-E86A1C)](https://github.com/FresherFlow/India-Jobs-Internships/issues/new?template=new_role.yaml)
+![Jobs](https://img.shields.io/badge/Jobs-109-2E7D32) ![Internships](https://img.shields.io/badge/Internships-35-E86A1C) ![Updated](https://img.shields.io/badge/Updated-01_Jan_27-777777) [![Site](https://img.shields.io/badge/Site-live-2E7D32)](https://fresherflow.github.io/India-Jobs-Internships/) [![Data](https://img.shields.io/badge/Data-json-4A3BAA)](https://github.com/FresherFlow/India-Jobs-Internships/blob/main/data/jobs.json) [![Contribute](https://img.shields.io/badge/Contribute-add_a_role-E86A1C)](https://github.com/FresherFlow/India-Jobs-Internships/issues/new?template=new_role.yaml)
 
 **Live site: https://fresherflow.github.io/India-Jobs-Internships/**
 
@@ -59,13 +59,6 @@ See [CONTRIBUTING.md](./CONTRIBUTING.md) to add or edit roles.
 <td>31 Dec 26</td>
 </tr>
 <tr>
-<td><strong>ixigo</strong></td>
-<td>SME - Hotels Backend Operations</td>
-<td>Gurugram<br>Haryana<br>India</td>
-<td align="center"><a href="https://jobs.smartrecruiters.com/ixigo/744000169389199-sme-hotels-backend-operations"><img alt="Apply" src="https://img.shields.io/badge/Apply-0E7C7B?style=for-the-badge&logoColor=white"></a></td>
-<td>30 Dec 26</td>
-</tr>
-<tr>
 <td><strong>apna</strong></td>
 <td>Field Operations Executive - Arctic Engine</td>
 <td>Bengaluru<br>Karnataka<br>India</td>
@@ -77,13 +70,6 @@ See [CONTRIBUTING.md](./CONTRIBUTING.md) to add or edit roles.
 <td>MIS Executive - Arctic Engine</td>
 <td>Bengaluru<br>Karnataka<br>India</td>
 <td align="center"><a href="https://apply.workable.com/j/24E121E92A"><img alt="Apply" src="https://img.shields.io/badge/Apply-0E7C7B?style=for-the-badge&logoColor=white"></a></td>
-<td>29 Dec 26</td>
-</tr>
-<tr>
-<td><strong>ixigo</strong></td>
-<td>Product Analyst - Intern</td>
-<td>Gurugram<br>Haryana<br>India</td>
-<td align="center"><a href="https://jobs.smartrecruiters.com/ixigo/744000169097389-product-analyst-intern"><img alt="Apply" src="https://img.shields.io/badge/Apply-0E7C7B?style=for-the-badge&logoColor=white"></a></td>
 <td>29 Dec 26</td>
 </tr>
 <tr>
@@ -539,13 +525,6 @@ See [CONTRIBUTING.md](./CONTRIBUTING.md) to add or edit roles.
 <td>Branch Operation Executive</td>
 <td>India&gt;MADHYA PRADESH&gt;Mandsaur&gt;Mandsaur</td>
 <td align="center"><a href="https://isfcareer.peoplestrong.com/api/cp/rest/altone/cp/job/HIN_BOE_1909849/v2?part=basic%2Corganisational%2Cdescriprion%2Cworkflow%2Cskill%2Cqualification%2Ccertification%2Clanguage%2Capplied&amp;isReqId=false"><img alt="Apply" src="https://img.shields.io/badge/Apply-0E7C7B?style=for-the-badge&logoColor=white"></a></td>
-<td>29 Oct 26</td>
-</tr>
-<tr>
-<td><strong>NVIDIA</strong></td>
-<td>SAP SD Business Systems Analyst</td>
-<td>India<br>Pune</td>
-<td align="center"><a href="https://nvidia.eightfold.ai/careers/job/893398429425"><img alt="Apply" src="https://img.shields.io/badge/Apply-0E7C7B?style=for-the-badge&logoColor=white"></a></td>
 <td>29 Oct 26</td>
 </tr>
 <tr>
@@ -1059,7 +1038,7 @@ See [CONTRIBUTING.md](./CONTRIBUTING.md) to add or edit roles.
 ---
 
 <details>
-<summary><b>🔒 Closed roles (186)</b> <small>— click to expand</small></summary>
+<summary><b>🔒 Closed roles (189)</b> <small>— click to expand</small></summary>
 
 <small>These postings are no longer accepting applications but are kept for reference and possible re-openings.</small>
 
@@ -1074,6 +1053,20 @@ See [CONTRIBUTING.md](./CONTRIBUTING.md) to add or edit roles.
 </tr>
 </thead>
 <tbody>
+<tr>
+<td><strong>ixigo</strong></td>
+<td>SME - Hotels Backend Operations 🔒</td>
+<td>Gurugram<br>Haryana<br>India</td>
+<td align="center"><a href="https://jobs.smartrecruiters.com/ixigo/744000169389199-sme-hotels-backend-operations"><img alt="Apply" src="https://img.shields.io/badge/Apply-0E7C7B?style=for-the-badge&logoColor=white"></a></td>
+<td>30 Dec 26</td>
+</tr>
+<tr>
+<td>↳</td>
+<td>Product Analyst - Intern 🔒</td>
+<td>Gurugram<br>Haryana<br>India</td>
+<td align="center"><a href="https://jobs.smartrecruiters.com/ixigo/744000169097389-product-analyst-intern"><img alt="Apply" src="https://img.shields.io/badge/Apply-0E7C7B?style=for-the-badge&logoColor=white"></a></td>
+<td>29 Dec 26</td>
+</tr>
 <tr>
 <td><strong>K12 Techno Services</strong></td>
 <td>Business Development Associate 🔒</td>
@@ -1324,6 +1317,13 @@ See [CONTRIBUTING.md](./CONTRIBUTING.md) to add or edit roles.
 <td>Associate, SME Sales 🔒</td>
 <td>Bengaluru</td>
 <td align="center"><a href="https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4748409005"><img alt="Apply" src="https://img.shields.io/badge/Apply-0E7C7B?style=for-the-badge&logoColor=white"></a></td>
+<td>29 Oct 26</td>
+</tr>
+<tr>
+<td><strong>NVIDIA</strong></td>
+<td>SAP SD Business Systems Analyst 🔒</td>
+<td>India<br>Pune</td>
+<td align="center"><a href="https://nvidia.eightfold.ai/careers/job/893398429425"><img alt="Apply" src="https://img.shields.io/badge/Apply-0E7C7B?style=for-the-badge&logoColor=white"></a></td>
 <td>29 Oct 26</td>
 </tr>
 <tr>
