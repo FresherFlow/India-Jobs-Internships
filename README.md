@@ -564,7 +564,7 @@ See [CONTRIBUTING.md](./CONTRIBUTING.md) to add or edit roles.
 </tr>
 <tr>
 <td><strong>Purplle</strong></td>
-<td>Executive – Supply Chain (Online distibution)</td>
+<td>Executive – Supply Chain (Online distribution)</td>
 <td>Mumbai<br>Maharashtra<br>India</td>
 <td align="center"><a href="https://purplle.turbohire.co/job/publicjobs/VKW3HnbpGAmxsyBQE2oEL9J0_Iupbf%2FNfxD6XJUeQgtegDnnD4JTIjZGMJv1amek"><img alt="Apply" src="https://img.shields.io/badge/Apply-0E7C7B?style=for-the-badge&logoColor=white"></a></td>
 <td>27 Oct 26</td>
@@ -627,7 +627,7 @@ See [CONTRIBUTING.md](./CONTRIBUTING.md) to add or edit roles.
 </tr>
 <tr>
 <td><strong>Purplle</strong></td>
-<td>Intern - Talent Acquistion (CPG)</td>
+<td>Intern - Talent Acquisition (CPG)</td>
 <td>Vikhroli<br>Mumbai<br>Maharashtra<br>India</td>
 <td align="center"><a href="https://purplle.turbohire.co/job/publicjobs/9nemm5KKTxJ%2FKDm7BSc_muC35rvBN7pPZjKcQ4zgzs0qdoGBHYXWTcaBvcVW9Jb1"><img alt="Apply" src="https://img.shields.io/badge/Apply-0E7C7B?style=for-the-badge&logoColor=white"></a></td>
 <td>14 Oct 26</td>
